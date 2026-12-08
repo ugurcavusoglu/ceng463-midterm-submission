@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+model & performance\_raw & robustness\_raw & cost\_raw\_train\_s & cost\_raw\_predict\_ms\_per\_1k & interpretability\_raw & simplicity\_raw & performance\_score & robustness\_score & interpretability\_score & cost\_score & simplicity\_score & weighted\_total \\
+\midrule
+DecisionTree & 0.707 & 0.649 & 0.085 & 1.824 & 4 & 4 & 0.906 & 0.558 & 0.750 & 0.909 & 0.667 & 0.790 \\
+AdaBoost & 0.698 & 0.681 & 0.165 & 1.795 & 2 & 3 & 0.704 & 1.000 & 0.250 & 0.736 & 0.333 & 0.663 \\
+NaiveBayes & 0.679 & 0.668 & 0.059 & 2.014 & 4 & 5 & 0.292 & 0.826 & 0.750 & 1.000 & 1.000 & 0.645 \\
+RandomForest & 0.712 & 0.655 & 1.338 & 11.884 & 2 & 3 & 1.000 & 0.635 & 0.250 & 0.186 & 0.333 & 0.626 \\
+LogisticRegression & 0.679 & 0.608 & 0.138 & 1.579 & 5 & 5 & 0.306 & 0.000 & 1.000 & 0.784 & 1.000 & 0.490 \\
+GradientBoosting & 0.690 & 0.668 & 2.733 & 2.239 & 1 & 2 & 0.535 & 0.817 & 0.000 & 0.000 & 0.000 & 0.377 \\
+kNN & 0.665 & 0.614 & 0.049 & 83.336 & 2 & 4 & 0.000 & 0.077 & 0.250 & 0.798 & 0.667 & 0.239 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Multi-criteria selection: raw values, min-max scores (1 = best) and weighted total (weights \{'performance': 0.4, 'robustness': 0.2, 'interpretability': 0.15, 'cost': 0.15, 'simplicity': 0.1\}).}
+\label{tab:q5_multicriteria}
+\end{table}

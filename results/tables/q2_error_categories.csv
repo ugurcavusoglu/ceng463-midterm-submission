@@ -1,0 +1,6 @@
+category,count,share_of_errors
+FP: cellular contact in low-interest period (euribor3m < 2),442,0.325
+FP: contact in low-employment period (high base rate),433,0.31838235294117645
+FN: pdays=999 (no previous-campaign contact day) in high-employment period,351,0.2580882352941177
+"FP: previous campaign succeeded, client declined",102,0.075
+FP: other,32,0.023529411764705882

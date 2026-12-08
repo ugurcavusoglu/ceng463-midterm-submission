@@ -1,0 +1,20 @@
+feature,missing,share,meaning
+PoolQC,1453,0.9952054794520548,feature absent (per data documentation)
+MiscFeature,1406,0.963013698630137,feature absent (per data documentation)
+Alley,1369,0.9376712328767123,feature absent (per data documentation)
+Fence,1179,0.8075342465753425,feature absent (per data documentation)
+MasVnrType,872,0.5972602739726027,feature absent (per data documentation)
+FireplaceQu,690,0.4726027397260274,feature absent (per data documentation)
+LotFrontage,259,0.1773972602739726,value not recorded
+GarageType,81,0.05547945205479452,feature absent (per data documentation)
+GarageYrBlt,81,0.05547945205479452,feature absent (per data documentation)
+GarageFinish,81,0.05547945205479452,feature absent (per data documentation)
+GarageQual,81,0.05547945205479452,feature absent (per data documentation)
+GarageCond,81,0.05547945205479452,feature absent (per data documentation)
+BsmtFinType2,38,0.026027397260273973,feature absent (per data documentation)
+BsmtExposure,38,0.026027397260273973,feature absent (per data documentation)
+BsmtFinType1,37,0.025342465753424658,feature absent (per data documentation)
+BsmtCond,37,0.025342465753424658,feature absent (per data documentation)
+BsmtQual,37,0.025342465753424658,feature absent (per data documentation)
+MasVnrArea,8,0.005479452054794521,value not recorded
+Electrical,1,0.0006849315068493151,value not recorded

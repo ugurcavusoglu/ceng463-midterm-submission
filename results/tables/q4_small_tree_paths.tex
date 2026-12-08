@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+leaf & rule & n\_train & weighted\_share\_yes & predicted \\
+\midrule
+3 & nr.employed \textless{}= 5087.65 AND contacted\_before \textless{}= 0.5 AND contact \textless{}= 0.5 & 1894 & 0.830 & yes \\
+4 & nr.employed \textless{}= 5087.65 AND contacted\_before \textless{}= 0.5 AND contact \textgreater{} 0.5 & 361 & 0.688 & yes \\
+6 & nr.employed \textless{}= 5087.65 AND contacted\_before \textgreater{} 0.5 AND nr.employed \textless{}= 5049.85 & 615 & 0.957 & yes \\
+7 & nr.employed \textless{}= 5087.65 AND contacted\_before \textgreater{} 0.5 AND nr.employed \textgreater{} 5049.85 & 137 & 0.908 & yes \\
+10 & nr.employed \textgreater{} 5087.65 AND cons.conf.idx \textless{}= -46.65 AND day\_of\_week \textless{}= 1.5 & 832 & 0.515 & yes \\
+11 & nr.employed \textgreater{} 5087.65 AND cons.conf.idx \textless{}= -46.65 AND day\_of\_week \textgreater{} 1.5 & 816 & 0.790 & yes \\
+13 & nr.employed \textgreater{} 5087.65 AND cons.conf.idx \textgreater{} -46.65 AND emp.var.rate \textless{}= 0.5 & 5630 & 0.407 & no \\
+14 & nr.employed \textgreater{} 5087.65 AND cons.conf.idx \textgreater{} -46.65 AND emp.var.rate \textgreater{} 0.5 & 14420 & 0.266 & no \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{All decision paths of the depth-3 tree (TRAIN support; share computed with the tree's class weights). Category codes are in results/q4\_small\_tree\_category\_codes.json.}
+\label{tab:q4_small_tree_paths}
+\end{table}

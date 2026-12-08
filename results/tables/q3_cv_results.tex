@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & config & train\_rmse\_log & cv\_rmse\_log & cv\_rmse\_log\_sd & cv\_rmse\_usd & cv\_mae\_usd & cv\_r2 \\
+\midrule
+Dummy (mean of log price) &  & 0.398 & 0.400 & 0.020 & 81834.395 & 56400.194 & -0.051 \\
+OLS &  & 0.091 & 0.157 & 0.020 & 36754.523 & 18593.172 & 0.757 \\
+Ridge & alpha=31.62 & 0.106 & 0.129 & 0.021 & 31172.965 & 16047.375 & 0.816 \\
+Lasso & alpha=0.001 & 0.105 & 0.129 & 0.022 & 31594.746 & 15837.361 & 0.802 \\
+DecisionTree & max\_depth=8, min\_samples\_leaf=5 & 0.108 & 0.199 & 0.011 & 42215.221 & 26980.405 & 0.720 \\
+RandomForest & min\_samples\_leaf=1, max\_features=0.33 & 0.053 & 0.142 & 0.013 & 32065.776 & 18067.640 & 0.838 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Ames: 5-fold CV on TRAIN (selection by CV RMSE of log price; dollar metrics on the original scale).}
+\label{tab:q3_cv_results}
+\end{table}

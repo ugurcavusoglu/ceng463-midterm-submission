@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & params & cv\_macro\_f1 & cv\_macro\_f1\_sd & cv\_accuracy & cv\_roc\_auc & cv\_pr\_auc & fit\_time\_s \\
+\midrule
+BernoulliNB & \{alpha: 10.0, n\_bins: 20\} & 0.664 & 0.009 & 0.816 & 0.786 & 0.413 & 0.071 \\
+GaussianNB & \{var\_smoothing: 0.01, with\_onehot: true\} & 0.679 & 0.008 & 0.868 & 0.779 & 0.392 & 0.066 \\
+LogisticRegression & \{C: 10.0, class\_weight: balanced\} & 0.679 & 0.010 & 0.830 & 0.794 & 0.454 & 0.153 \\
+kNN & \{n\_neighbors: 5, weights: uniform\} & 0.665 & 0.009 & 0.894 & 0.730 & 0.333 & 0.048 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Best configuration per model family (5-fold stratified CV on TRAIN, selected by mean Macro-F1).}
+\label{tab:q2_best_per_family}
+\end{table}

@@ -1,0 +1,5 @@
+model,params,cv_macro_f1,cv_macro_f1_sd,train_macro_f1,cv_roc_auc,fit_time_s
+AdaBoost,"{""n_estimators"": 10, ""learning_rate"": 0.5, ""balanced"": true}",0.6979946018448109,0.012454925352562525,0.6978892920102133,0.7660943122465899,0.1593392848968506
+DecisionTree,"{""criterion"": ""gini"", ""max_depth"": 5, ""min_samples_leaf"": 50, ""ccp_alpha"": 0.0, ""class_weight"": ""balanced""}",0.7113073716385673,0.009333477995899437,0.7115841908659462,0.7862878320074397,0.0921557903289795
+GradientBoosting,"{""n_estimators"": 100, ""learning_rate"": 0.1, ""max_depth"": 3, ""balanced"": true}",0.6912124497622376,0.010210318678569327,0.6970000326541503,0.7989947985566833,2.388963985443115
+RandomForest,"{""n_estimators"": 100, ""max_depth"": 16, ""max_features"": 0.1, ""min_samples_leaf"": 1, ""class_weight"": ""balanced""}",0.7137753485412117,0.007851773919166914,0.8899558159186245,0.7880884326855688,1.089365816116333

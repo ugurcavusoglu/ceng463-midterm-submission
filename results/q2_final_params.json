@@ -1,0 +1,27 @@
+{
+  "Dummy": [
+    "Dummy",
+    {}
+  ],
+  "LogisticRegression": [
+    "LogisticRegression",
+    {
+      "C": 10.0,
+      "class_weight": "balanced"
+    }
+  ],
+  "NaiveBayes": [
+    "GaussianNB",
+    {
+      "var_smoothing": 0.01,
+      "with_onehot": true
+    }
+  ],
+  "kNN": [
+    "kNN",
+    {
+      "n_neighbors": 5,
+      "weights": "uniform"
+    }
+  ]
+}

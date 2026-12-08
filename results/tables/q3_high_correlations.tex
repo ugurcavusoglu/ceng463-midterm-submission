@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+feature\_a & feature\_b & pearson\_r \\
+\midrule
+YearBuilt & GarageYrBlt & 0.848 \\
+TotalBsmtSF & 1stFlrSF & 0.843 \\
+GrLivArea & TotRmsAbvGrd & 0.829 \\
+GarageCars & GarageArea & 0.884 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Ames: numeric predictor pairs with |r| \textgreater{}= 0.8 (TRAIN rows).}
+\label{tab:q3_high_correlations}
+\end{table}

@@ -1,0 +1,12 @@
+{
+  "Ridge_alpha": 31.622776601683793,
+  "Lasso_alpha": 0.001,
+  "DecisionTree": {
+    "max_depth": 8,
+    "min_samples_leaf": 5
+  },
+  "RandomForest": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  }
+}

@@ -1,0 +1,2 @@
+model,test_macro_f1,ci95_low,ci95_high,resamples,sampling_unit
+DecisionTree,0.6920662184752043,0.6782272242664931,0.7055546787826619,2000,test example (row)

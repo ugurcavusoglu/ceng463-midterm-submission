@@ -1,0 +1,72 @@
+{
+  "selection_rule": "highest weighted total under WEIGHTS on the multi-criteria table",
+  "selected": "DecisionTree",
+  "candidates": {
+    "LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "NaiveBayes": [
+      "GaussianNB",
+      {
+        "var_smoothing": 0.01,
+        "with_onehot": true
+      }
+    ],
+    "kNN": [
+      "kNN",
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      }
+    ],
+    "DecisionTree": [
+      "DecisionTree",
+      {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "RandomForest": [
+      "RandomForest",
+      {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "max_features": 0.1,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      }
+    ],
+    "AdaBoost": [
+      "AdaBoost",
+      {
+        "n_estimators": 10,
+        "learning_rate": 0.5,
+        "balanced": true
+      }
+    ],
+    "GradientBoosting": [
+      "GradientBoosting",
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "balanced": true
+      }
+    ]
+  },
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "simplicity": 0.1
+  },
+  "label_rule": "each model's predict() (no tuned threshold)"
+}

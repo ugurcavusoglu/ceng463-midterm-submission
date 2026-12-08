@@ -1,0 +1,201 @@
+{
+  "rows": 1460,
+  "numeric_features": 35,
+  "categorical_features": 44,
+  "split_sizes": {
+    "train": 876,
+    "val": 292,
+    "test": 292
+  },
+  "target_train": {
+    "mean": 180720.049086758,
+    "median": 162000.0,
+    "min": 40000.0,
+    "max": 755000.0,
+    "skew": 2.0472371084345826,
+    "skew_log1p": 0.2559166691346595
+  },
+  "grlivarea_over_4000_train": [
+    {
+      "row": 523,
+      "GrLivArea": 4676,
+      "SalePrice": 184750,
+      "SaleCondition": "Partial",
+      "OverallQual": 10
+    },
+    {
+      "row": 691,
+      "GrLivArea": 4316,
+      "SalePrice": 755000,
+      "SaleCondition": "Normal",
+      "OverallQual": 10
+    },
+    {
+      "row": 1182,
+      "GrLivArea": 4476,
+      "SalePrice": 745000,
+      "SaleCondition": "Abnorml",
+      "OverallQual": 10
+    }
+  ],
+  "grlivarea_over_4000_count": {
+    "train": 3,
+    "val": 1,
+    "test": 0
+  },
+  "lasso_nonzero_at_best_alpha": 89,
+  "n_features_after_encoding": 260,
+  "validation_rows_over_4000_sqft": 1,
+  "best_by_cv": "Lasso",
+  "best_alpha": {
+    "Ridge": 31.622776601683793,
+    "Lasso": 0.001
+  },
+  "best_dt": {
+    "max_depth": 8,
+    "min_samples_leaf": 5
+  },
+  "best_rf": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  },
+  "best_on_validation": "RandomForest"
+}
+
+== q3_missing
+     feature  missing  share                                 meaning
+      PoolQC     1453 0.9952 feature absent (per data documentation)
+ MiscFeature     1406 0.9630 feature absent (per data documentation)
+       Alley     1369 0.9377 feature absent (per data documentation)
+       Fence     1179 0.8075 feature absent (per data documentation)
+  MasVnrType      872 0.5973 feature absent (per data documentation)
+ FireplaceQu      690 0.4726 feature absent (per data documentation)
+ LotFrontage      259 0.1774                      value not recorded
+  GarageType       81 0.0555 feature absent (per data documentation)
+ GarageYrBlt       81 0.0555 feature absent (per data documentation)
+GarageFinish       81 0.0555 feature absent (per data documentation)
+  GarageQual       81 0.0555 feature absent (per data documentation)
+  GarageCond       81 0.0555 feature absent (per data documentation)
+BsmtFinType2       38 0.0260 feature absent (per data documentation)
+BsmtExposure       38 0.0260 feature absent (per data documentation)
+BsmtFinType1       37 0.0253 feature absent (per data documentation)
+    BsmtCond       37 0.0253 feature absent (per data documentation)
+    BsmtQual       37 0.0253 feature absent (per data documentation)
+  MasVnrArea        8 0.0055                      value not recorded
+  Electrical        1 0.0007                      value not recorded
+
+== q3_target_correlations
+     feature  abs_r_with_SalePrice
+ OverallQual                0.7868
+   GrLivArea                0.7319
+ TotalBsmtSF                0.6451
+    1stFlrSF                0.6202
+  GarageCars                0.6084
+  GarageArea                0.6021
+    FullBath                0.5582
+TotRmsAbvGrd                0.5411
+   YearBuilt                0.5146
+  MasVnrArea                0.5054
+
+== q3_high_correlations
+  feature_a    feature_b  pearson_r
+  YearBuilt  GarageYrBlt     0.8480
+TotalBsmtSF     1stFlrSF     0.8427
+  GrLivArea TotRmsAbvGrd     0.8292
+ GarageCars   GarageArea     0.8844
+
+== q3_cv_results
+                    model                                config  train_rmse_log  cv_rmse_log  cv_rmse_log_sd  cv_rmse_usd  cv_mae_usd   cv_r2
+Dummy (mean of log price)                                   NaN          0.3982       0.4003          0.0197   81834.3946  56400.1942 -0.0505
+                      OLS                                   NaN          0.0914       0.1572          0.0201   36754.5229  18593.1715  0.7575
+                    Ridge                           alpha=31.62          0.1061       0.1291          0.0206   31172.9653  16047.3749  0.8156
+                    Lasso                           alpha=0.001          0.1054       0.1288          0.0215   31594.7459  15837.3611  0.8016
+             DecisionTree       max_depth=8, min_samples_leaf=5          0.1076       0.1995          0.0106   42215.2209  26980.4054  0.7199
+             RandomForest min_samples_leaf=1, max_features=0.33          0.0529       0.1422          0.0128   32065.7765  18067.6398  0.8378
+
+== q3_coef_stability
+     feature  OLS_mean  OLS_sd  Ridge_mean  Ridge_sd  Lasso_mean  Lasso_sd  Lasso_zero_share
+   GrLivArea    0.0670  0.0137      0.0586    0.0108      0.1203    0.0217              0.00
+TotRmsAbvGrd    0.0098  0.0162      0.0196    0.0105      0.0117    0.0104              0.16
+  GarageCars    0.0223  0.0117      0.0201    0.0064      0.0191    0.0084              0.02
+  GarageArea    0.0229  0.0118      0.0189    0.0066      0.0189    0.0077              0.00
+ TotalBsmtSF    0.0282  0.0146      0.0321    0.0075      0.0403    0.0082              0.00
+    1stFlrSF    0.0347  0.0117      0.0338    0.0079      0.0012    0.0030              0.80
+ OverallQual    0.0468  0.0101      0.0671    0.0059      0.0720    0.0068              0.00
+   YearBuilt    0.0442  0.0222      0.0332    0.0084      0.0422    0.0132              0.00
+
+== q3_depth_curve
+ max_depth  train  validation
+         1 0.2917      0.2718
+         2 0.2478      0.2279
+         3 0.2110      0.2044
+         4 0.1790      0.2057
+         5 0.1511      0.1926
+         6 0.1260      0.1932
+         7 0.1036      0.1919
+         8 0.0837      0.2025
+         9 0.0656      0.2223
+        10 0.0516      0.2155
+        11 0.0373      0.2181
+        12 0.0256      0.2227
+        13 0.0174      0.2144
+        14 0.0125      0.2271
+        15 0.0089      0.2208
+        16 0.0047      0.2167
+        17 0.0017      0.2240
+        18 0.0005      0.2182
+        19 0.0000      0.2179
+        20 0.0000      0.2143
+
+== q3_poly_curve
+ degree  n_terms  train  validation
+      1        6 0.1657      0.2007
+      2       27 0.1545      0.1483
+      3       83 0.1457      0.7212
+      4      209 0.1256      5.7526
+      5      461 0.0982    399.7413
+
+== q3_validation_metrics
+       model    MAE_usd   RMSE_usd      R2  RMSE_log
+       Dummy 54881.5169 79222.8542 -0.0428    0.3861
+         OLS 18773.3114 77887.2984 -0.0079    0.1770
+       Ridge 18711.4512 88862.1141 -0.3120    0.1732
+       Lasso 18965.7025 96493.0637 -0.5470    0.1765
+DecisionTree 28466.6955 47128.6033  0.6310    0.2050
+RandomForest 15773.9281 28367.0763  0.8663    0.1286
+
+== q3_validation_metrics_sensitivity
+       model    MAE_usd   RMSE_usd      R2  RMSE_log
+       Dummy 55048.1700 79357.9764 -0.0430    0.3867
+         OLS 14484.2825 23913.5889  0.9053    0.1224
+       Ridge 13697.9927 20507.8652  0.9303    0.1073
+       Lasso 13496.3848 20722.0369  0.9289    0.1067
+DecisionTree 27559.5933 43987.0887  0.6795    0.1961
+RandomForest 15187.8875 26233.0100  0.8860    0.1206
+
+== q3_large_residuals
+ row  SalePrice    predicted      residual  abs_log_residual  GrLivArea  OverallQual  OverallCond  YearBuilt Neighborhood SaleCondition MSZoning  LotArea
+1298     160000 1770537.1439 -1.610537e+06            2.4039       5642           10            5       2008      Edwards       Partial       RL    63887
+ 588     143000  244117.6818 -1.011177e+05            0.5348       1473            5            8       1968      ClearCr       Partial       RL    25095
+ 970     135000   86978.4103  4.802159e+04            0.4396       1192            4            4       1949        NAmes       Abnorml       RL    10800
+ 710      52000   80505.1385 -2.850514e+04            0.4371        729            3            6       1935      BrkSide        Normal       RL     4130
+1453      84500  126571.2118 -4.207121e+04            0.4040       1140            5            5       2006      Mitchel       Abnorml       RL    17217
+ 583     325000  232600.7588  9.239924e+04            0.3345       2775           10            9       1893      OldTown        Normal       RM    13500
+ 714     130500  178921.2602 -4.842126e+04            0.3156       1479            6            8       1976       Sawyer        Normal       RL    13517
+ 728     110000  148244.3799 -3.824438e+04            0.2984       1776            5            5       1958        NAmes       Abnorml       RL    11475
+
+== q3_residuals_by_salecondition
+SaleCondition   n  mean_residual  mean_abs_log_residual
+      Abnorml  23     -3002.2282                 0.1219
+       Alloca   3     18589.1533                 0.1163
+       Family   4    -10323.2732                 0.1191
+       Normal 241      1798.4941                 0.0671
+      Partial  21    -68414.7259                 0.2180
+
+== q3_residuals_by_band
+           predicted_band  n  mean_residual  sd_residual
+  (69368.025, 125251.247] 59      2103.9946   13256.4870
+  (125251.247, 150039.29] 58       665.9568   13380.0483
+  (150039.29, 186595.005] 58        -4.7982   12572.1316
+ (186595.005, 232378.288] 58     -2910.9038   18804.8606
+(232378.288, 1770537.144] 59    -17822.0256  213739.4887

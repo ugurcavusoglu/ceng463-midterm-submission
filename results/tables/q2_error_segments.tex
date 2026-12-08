@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+segment & n & positive\_rate & error\_rate & recall\_yes \\
+\midrule
+regime=high employment & 7280 & 0.065 & 0.118 & 0.255 \\
+regime=low employment & 955 & 0.479 & 0.521 & 1.000 \\
+poutcome=failure & 836 & 0.142 & 0.298 & 0.773 \\
+poutcome=nonexistent & 7122 & 0.089 & 0.142 & 0.489 \\
+poutcome=success & 277 & 0.632 & 0.368 & 1.000 \\
+contact=cellular & 5145 & 0.150 & 0.221 & 0.670 \\
+contact=telephone & 3090 & 0.050 & 0.073 & 0.381 \\
+contacted\_before=0 & 7932 & 0.093 & 0.157 & 0.524 \\
+contacted\_before=1 & 303 & 0.627 & 0.373 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Validation error rate and recall of the positive class per segment (LogisticRegression).}
+\label{tab:q2_error_segments}
+\end{table}

@@ -1,0 +1,50 @@
+{
+  "finals": {
+    "DecisionTree": [
+      "DecisionTree",
+      {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "RandomForest": [
+      "RandomForest",
+      {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "max_features": 0.1,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      }
+    ],
+    "AdaBoost": [
+      "AdaBoost",
+      {
+        "n_estimators": 10,
+        "learning_rate": 0.5,
+        "balanced": true
+      }
+    ],
+    "GradientBoosting": [
+      "GradientBoosting",
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "balanced": true
+      }
+    ],
+    "Reference: LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ]
+  },
+  "reference_model": "LogisticRegression",
+  "small_tree_leaves": 8
+}

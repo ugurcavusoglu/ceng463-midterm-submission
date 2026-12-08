@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+model\_A & model\_B & observed\_diff & ci95\_low & ci95\_high & share\_resamples\_diff\_le\_0 & sampling\_unit & resamples \\
+\midrule
+RandomForest & LogisticRegression & 0.032 & 0.023 & 0.041 & 0.000 & validation row & 2000 \\
+RandomForest & LogisticRegression & 0.032 & 0.002 & 0.060 & 0.015 & block of \textasciitilde{}164 consecutive validation rows (time order), 50 blocks & 2000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Paired bootstrap of the VALIDATION Macro-F1 difference (A minus B; labels from predict). Row 1: rows resampled; row 2 (sensitivity): time-ordered blocks resampled.}
+\label{tab:q5_paired_bootstrap}
+\end{table}

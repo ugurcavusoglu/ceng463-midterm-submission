@@ -1,0 +1,94 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+feature & model & impurity & permutation\_val & permutation\_sd & impurity\_rank & permutation\_rank \\
+\midrule
+nr.employed & DecisionTree & 0.660 & 0.124 & 0.003 & 1 & 2 \\
+cons.conf.idx & DecisionTree & 0.157 & 0.049 & 0.003 & 2 & 4 \\
+euribor3m & DecisionTree & 0.060 & 0.099 & 0.003 & 3 & 3 \\
+emp.var.rate & DecisionTree & 0.036 & 0.177 & 0.003 & 4 & 1 \\
+contacted\_before & DecisionTree & 0.031 & 0.009 & 0.001 & 5 & 7 \\
+day\_of\_week & DecisionTree & 0.022 & 0.012 & 0.002 & 6 & 6 \\
+month & DecisionTree & 0.014 & 0.019 & 0.001 & 7 & 5 \\
+contact & DecisionTree & 0.008 & 0.004 & 0.001 & 8 & 9 \\
+age & DecisionTree & 0.005 & 0.004 & 0.001 & 9 & 8 \\
+cons.price.idx & DecisionTree & 0.003 & 0.000 & 0.000 & 10 & 15 \\
+previous & DecisionTree & 0.002 & 0.000 & 0.000 & 11 & 15 \\
+education & DecisionTree & 0.001 & 0.000 & 0.000 & 12 & 15 \\
+campaign & DecisionTree & 0.000 & 0.000 & 0.000 & 13 & 15 \\
+loan & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+job & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+housing & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+default & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+marital & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+pdays & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+poutcome & DecisionTree & 0.000 & 0.000 & 0.000 & 17 & 15 \\
+euribor3m & RandomForest & 0.154 & 0.015 & 0.002 & 1 & 2 \\
+age & RandomForest & 0.111 & -0.002 & 0.001 & 2 & 20 \\
+nr.employed & RandomForest & 0.092 & 0.019 & 0.003 & 3 & 1 \\
+emp.var.rate & RandomForest & 0.068 & 0.005 & 0.002 & 4 & 5 \\
+campaign & RandomForest & 0.062 & 0.000 & 0.002 & 5 & 14 \\
+job & RandomForest & 0.060 & 0.002 & 0.001 & 6 & 7 \\
+education & RandomForest & 0.056 & -0.000 & 0.002 & 7 & 16 \\
+cons.price.idx & RandomForest & 0.055 & 0.001 & 0.001 & 8 & 9 \\
+day\_of\_week & RandomForest & 0.048 & 0.001 & 0.002 & 9 & 10 \\
+cons.conf.idx & RandomForest & 0.040 & 0.005 & 0.002 & 10 & 6 \\
+month & RandomForest & 0.038 & 0.011 & 0.002 & 11 & 3 \\
+pdays & RandomForest & 0.033 & 0.000 & 0.000 & 12 & 13 \\
+marital & RandomForest & 0.030 & 0.000 & 0.001 & 13 & 11 \\
+poutcome & RandomForest & 0.028 & -0.000 & 0.001 & 14 & 15 \\
+contacted\_before & RandomForest & 0.026 & 0.000 & 0.001 & 15 & 12 \\
+contact & RandomForest & 0.022 & 0.008 & 0.004 & 16 & 4 \\
+housing & RandomForest & 0.021 & -0.000 & 0.002 & 17 & 17 \\
+previous & RandomForest & 0.019 & -0.001 & 0.001 & 18 & 18 \\
+loan & RandomForest & 0.018 & -0.001 & 0.001 & 19 & 19 \\
+default & RandomForest & 0.018 & 0.002 & 0.002 & 20 & 8 \\
+nr.employed & AdaBoost & 0.369 & 0.140 & 0.003 & 1 & 1 \\
+contacted\_before & AdaBoost & 0.262 & 0.008 & 0.001 & 2 & 2 \\
+emp.var.rate & AdaBoost & 0.245 & 0.002 & 0.001 & 3 & 3 \\
+pdays & AdaBoost & 0.124 & 0.000 & 0.000 & 4 & 12 \\
+age & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+education & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+day\_of\_week & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+month & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+contact & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+loan & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+housing & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+default & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+job & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+marital & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+campaign & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+euribor3m & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+cons.conf.idx & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+cons.price.idx & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+previous & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+poutcome & AdaBoost & 0.000 & 0.000 & 0.000 & 12 & 12 \\
+nr.employed & GradientBoosting & 0.376 & 0.048 & 0.003 & 1 & 2 \\
+emp.var.rate & GradientBoosting & 0.204 & 0.060 & 0.003 & 2 & 1 \\
+euribor3m & GradientBoosting & 0.164 & 0.027 & 0.002 & 3 & 3 \\
+cons.conf.idx & GradientBoosting & 0.095 & 0.005 & 0.002 & 4 & 7 \\
+month & GradientBoosting & 0.037 & 0.016 & 0.001 & 5 & 4 \\
+contacted\_before & GradientBoosting & 0.020 & 0.007 & 0.001 & 6 & 6 \\
+day\_of\_week & GradientBoosting & 0.020 & 0.009 & 0.001 & 7 & 5 \\
+age & GradientBoosting & 0.018 & 0.002 & 0.002 & 8 & 10 \\
+poutcome & GradientBoosting & 0.016 & 0.004 & 0.001 & 9 & 9 \\
+campaign & GradientBoosting & 0.014 & 0.005 & 0.001 & 10 & 8 \\
+contact & GradientBoosting & 0.011 & -0.002 & 0.001 & 11 & 20 \\
+job & GradientBoosting & 0.006 & -0.000 & 0.001 & 12 & 17 \\
+cons.price.idx & GradientBoosting & 0.004 & 0.001 & 0.001 & 13 & 12 \\
+default & GradientBoosting & 0.004 & -0.000 & 0.000 & 14 & 18 \\
+pdays & GradientBoosting & 0.003 & 0.001 & 0.000 & 15 & 13 \\
+education & GradientBoosting & 0.003 & 0.001 & 0.001 & 16 & 11 \\
+previous & GradientBoosting & 0.002 & -0.001 & 0.000 & 17 & 19 \\
+marital & GradientBoosting & 0.001 & 0.000 & 0.000 & 18 & 15 \\
+housing & GradientBoosting & 0.001 & 0.000 & 0.000 & 19 & 16 \\
+loan & GradientBoosting & 0.001 & 0.000 & 0.001 & 20 & 14 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Impurity-based vs permutation importance (VALIDATION, Macro-F1 drop, 10 repeats).}
+\label{tab:q4_feature_importance}
+\end{table}

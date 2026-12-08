@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & cv\_macro\_f1\_mean & cv\_macro\_f1\_sd & cv\_macro\_f1\_min & cv\_macro\_f1\_max & cv\_accuracy\_mean & cv\_accuracy\_sd \\
+\midrule
+RandomForest & 0.712 & 0.008 & 0.693 & 0.723 & 0.873 & 0.004 \\
+DecisionTree & 0.707 & 0.016 & 0.658 & 0.722 & 0.859 & 0.013 \\
+AdaBoost & 0.698 & 0.011 & 0.676 & 0.713 & 0.872 & 0.005 \\
+GradientBoosting & 0.690 & 0.010 & 0.668 & 0.708 & 0.840 & 0.006 \\
+LogisticRegression & 0.679 & 0.008 & 0.666 & 0.697 & 0.830 & 0.006 \\
+NaiveBayes & 0.679 & 0.010 & 0.663 & 0.694 & 0.868 & 0.005 \\
+kNN & 0.665 & 0.009 & 0.653 & 0.680 & 0.893 & 0.003 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Finalized candidates: 5-fold stratified CV repeated 3 times on TRAIN (15 folds, same folds for every model; sd across these overlapping folds, ddof = 1). The same TRAIN rows were used to choose the hyperparameters, so these means can be optimistic; the VALIDATION columns of later tables are the independent comparison.}
+\label{tab:q5_cv_comparison}
+\end{table}

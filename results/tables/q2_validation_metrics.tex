@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+model & accuracy & macro\_f1 & roc\_auc & pr\_auc & precision\_no & recall\_no & f1\_no & precision\_yes & recall\_yes & f1\_yes & fit\_s & predict\_s \\
+\midrule
+Dummy & 0.887 & 0.470 & 0.500 & 0.113 & 0.887 & 1.000 & 0.940 & 0.000 & 0.000 & 0.000 & 0.055 & 0.040 \\
+LogisticRegression & 0.835 & 0.681 & 0.800 & 0.462 & 0.947 & 0.862 & 0.903 & 0.364 & 0.622 & 0.459 & 0.118 & 0.040 \\
+NaiveBayes & 0.873 & 0.685 & 0.778 & 0.386 & 0.929 & 0.927 & 0.928 & 0.437 & 0.445 & 0.441 & 0.058 & 0.043 \\
+kNN & 0.889 & 0.653 & 0.731 & 0.325 & 0.914 & 0.966 & 0.939 & 0.517 & 0.284 & 0.367 & 0.048 & 0.597 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Finalized Q2 candidates on the VALIDATION split (labels from predict, i.e. the most probable class). Per-class columns: no = 0, yes = 1. pr\_auc = average precision.}
+\label{tab:q2_validation_metrics}
+\end{table}

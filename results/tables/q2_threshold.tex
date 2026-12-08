@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+setting & threshold & accuracy & macro\_f1 & recall\_yes & precision\_yes \\
+\midrule
+LR (no weights), threshold 0.5 & 0.500 & 0.899 & 0.641 & 0.225 & 0.657 \\
+LR (no weights), threshold tuned on TRAIN OOF & 0.230 & 0.880 & 0.719 & 0.545 & 0.473 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Decision-threshold choice for logistic regression: threshold picked on out-of-fold TRAIN probabilities, reported on VALIDATION.}
+\label{tab:q2_threshold}
+\end{table}

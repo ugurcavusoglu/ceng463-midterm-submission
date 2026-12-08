@@ -1,0 +1,6 @@
+model,share_of_wins
+NaiveBayes,0.5151
+DecisionTree,0.3484
+LogisticRegression,0.0779
+AdaBoost,0.0529
+RandomForest,0.0057

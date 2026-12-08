@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+row & SalePrice & predicted & residual & abs\_log\_residual & GrLivArea & OverallQual & OverallCond & YearBuilt & Neighborhood & SaleCondition & MSZoning & LotArea \\
+\midrule
+1298 & 160000 & 1,770,537.14 & -1,610,537.14 & 2.40 & 5642 & 10 & 5 & 2008 & Edwards & Partial & RL & 63887 \\
+588 & 143000 & 244,117.68 & -101,117.68 & 0.53 & 1473 & 5 & 8 & 1968 & ClearCr & Partial & RL & 25095 \\
+970 & 135000 & 86,978.41 & 48,021.59 & 0.44 & 1192 & 4 & 4 & 1949 & NAmes & Abnorml & RL & 10800 \\
+710 & 52000 & 80,505.14 & -28,505.14 & 0.44 & 729 & 3 & 6 & 1935 & BrkSide & Normal & RL & 4130 \\
+1453 & 84500 & 126,571.21 & -42,071.21 & 0.40 & 1140 & 5 & 5 & 2006 & Mitchel & Abnorml & RL & 17217 \\
+583 & 325000 & 232,600.76 & 92,399.24 & 0.33 & 2775 & 10 & 9 & 1893 & OldTown & Normal & RM & 13500 \\
+714 & 130500 & 178,921.26 & -48,421.26 & 0.32 & 1479 & 6 & 8 & 1976 & Sawyer & Normal & RL & 13517 \\
+728 & 110000 & 148,244.38 & -38,244.38 & 0.30 & 1776 & 5 & 5 & 1958 & NAmes & Abnorml & RL & 11475 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Eight largest VALIDATION residuals of Lasso (by absolute log residual).}
+\label{tab:q3_large_residuals}
+\end{table}

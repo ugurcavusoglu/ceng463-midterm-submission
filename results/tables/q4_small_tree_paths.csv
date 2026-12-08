@@ -1,0 +1,9 @@
+leaf,rule,n_train,weighted_share_yes,predicted
+3,nr.employed <= 5087.65 AND contacted_before <= 0.5 AND contact <= 0.5,1894,0.8303997575696326,yes
+4,nr.employed <= 5087.65 AND contacted_before <= 0.5 AND contact > 0.5,361,0.6881537476099121,yes
+6,nr.employed <= 5087.65 AND contacted_before > 0.5 AND nr.employed <= 5049.85,615,0.9565722218497656,yes
+7,nr.employed <= 5087.65 AND contacted_before > 0.5 AND nr.employed > 5049.85,137,0.907528181998927,yes
+10,nr.employed > 5087.65 AND cons.conf.idx <= -46.65 AND day_of_week <= 1.5,832,0.5154788933682016,yes
+11,nr.employed > 5087.65 AND cons.conf.idx <= -46.65 AND day_of_week > 1.5,816,0.7902382754767295,yes
+13,nr.employed > 5087.65 AND cons.conf.idx > -46.65 AND emp.var.rate <= 0.5,5630,0.40744668453847477,no
+14,nr.employed > 5087.65 AND cons.conf.idx > -46.65 AND emp.var.rate > 0.5,14420,0.2659246479087104,no

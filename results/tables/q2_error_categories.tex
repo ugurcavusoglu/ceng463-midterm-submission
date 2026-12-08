@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+category & count & share\_of\_errors \\
+\midrule
+FP: cellular contact in low-interest period (euribor3m \textless{} 2) & 442 & 0.325 \\
+FP: contact in low-employment period (high base rate) & 433 & 0.318 \\
+FN: pdays=999 (no previous-campaign contact day) in high-employment period & 351 & 0.258 \\
+FP: previous campaign succeeded, client declined & 102 & 0.075 \\
+FP: other & 32 & 0.024 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Error categories of LogisticRegression on VALIDATION (1360 errors). Regime cut: nr.employed \textless{} 5076.25.}
+\label{tab:q2_error_categories}
+\end{table}

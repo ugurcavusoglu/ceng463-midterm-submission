@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+model & MAE\_usd & RMSE\_usd & R2 & RMSE\_log \\
+\midrule
+Dummy & 54,881.517 & 79,222.854 & -0.043 & 0.386 \\
+OLS & 18,773.311 & 77,887.298 & -0.008 & 0.177 \\
+Ridge & 18,711.451 & 88,862.114 & -0.312 & 0.173 \\
+Lasso & 18,965.702 & 96,493.064 & -0.547 & 0.176 \\
+DecisionTree & 28,466.696 & 47,128.603 & 0.631 & 0.205 \\
+RandomForest & 15,773.928 & 28,367.076 & 0.866 & 0.129 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Ames VALIDATION metrics (MAE and RMSE in US dollars, R\textasciicircum{}2 on the dollar scale, RMSE\_log on log1p prices).}
+\label{tab:q3_validation_metrics}
+\end{table}

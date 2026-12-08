@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+criterion & params & cv\_macro\_f1 & cv\_macro\_f1\_sd & train\_macro\_f1 \\
+\midrule
+entropy & \{criterion: entropy, max\_depth: 5, min\_samples\_leaf: 50, ccp\_alpha: 0.0, class\_weight: balanced\} & 0.709 & 0.008 & 0.710 \\
+gini & \{criterion: gini, max\_depth: 5, min\_samples\_leaf: 50, ccp\_alpha: 0.0, class\_weight: balanced\} & 0.711 & 0.009 & 0.712 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Best decision tree per split criterion (CV on TRAIN).}
+\label{tab:q4_dt_gini_vs_entropy}
+\end{table}

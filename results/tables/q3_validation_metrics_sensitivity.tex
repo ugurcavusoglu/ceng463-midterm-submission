@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+model & MAE\_usd & RMSE\_usd & R2 & RMSE\_log \\
+\midrule
+Dummy & 55,048.170 & 79,357.976 & -0.043 & 0.387 \\
+OLS & 14,484.283 & 23,913.589 & 0.905 & 0.122 \\
+Ridge & 13,697.993 & 20,507.865 & 0.930 & 0.107 \\
+Lasso & 13,496.385 & 20,722.037 & 0.929 & 0.107 \\
+DecisionTree & 27,559.593 & 43,987.089 & 0.680 & 0.196 \\
+RandomForest & 15,187.887 & 26,233.010 & 0.886 & 0.121 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Sensitivity analysis: VALIDATION metrics of the same models without houses above 4,000 sq ft (1 row).}
+\label{tab:q3_validation_metrics_sensitivity}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+changed\_weight & factor & winner & runner\_up & margin \\
+\midrule
+performance & 0.500 & DecisionTree & NaiveBayes & 0.028 \\
+performance & 1.500 & DecisionTree & RandomForest & 0.121 \\
+performance & 0.000 & NaiveBayes & DecisionTree & 0.168 \\
+robustness & 0.500 & DecisionTree & AdaBoost & 0.190 \\
+robustness & 1.500 & DecisionTree & AdaBoost & 0.075 \\
+robustness & 0.000 & DecisionTree & RandomForest & 0.224 \\
+interpretability & 0.500 & DecisionTree & AdaBoost & 0.096 \\
+interpretability & 1.500 & DecisionTree & NaiveBayes & 0.135 \\
+interpretability & 0.000 & DecisionTree & AdaBoost & 0.061 \\
+cost & 0.500 & DecisionTree & RandomForest & 0.119 \\
+cost & 1.500 & DecisionTree & NaiveBayes & 0.129 \\
+cost & 0.000 & DecisionTree & RandomForest & 0.065 \\
+simplicity & 0.500 & DecisionTree & AdaBoost & 0.116 \\
+simplicity & 1.500 & DecisionTree & NaiveBayes & 0.122 \\
+simplicity & 0.000 & DecisionTree & AdaBoost & 0.104 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{One-at-a-time weight changes (x0.5, x1.5, x0 = criterion removed), renormalised.}
+\label{tab:q5_weight_sensitivity}
+\end{table}

@@ -1,0 +1,39 @@
+{
+  "raw_rows": 41188,
+  "raw_columns": 21,
+  "exact_duplicates": 12,
+  "rows_after_dedup": 41176,
+  "positive_rate": 0.11266271614532737,
+  "split_sizes": {
+    "train": 24705,
+    "val": 8235,
+    "test": 8236
+  },
+  "split_positive_rate": {
+    "train": 0.11264926128314107,
+    "val": 0.11268973891924712,
+    "test": 0.11267605633802817
+  },
+  "default_yes_rows_per_split": {
+    "train": 2,
+    "val": 1,
+    "test": 0
+  },
+  "train_positive_rate_by_row_order_decile": [
+    0.0299,
+    0.034,
+    0.0417,
+    0.0567,
+    0.0591,
+    0.0575,
+    0.1113,
+    0.1211,
+    0.153,
+    0.4623
+  ],
+  "rows_sharing_an_input_vector_with_train": {
+    "val": 502,
+    "test": 487
+  },
+  "distinct_input_vectors": 39167
+}

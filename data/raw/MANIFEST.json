@@ -1,0 +1,10 @@
+{
+  "bank": {
+    "file": "data/raw/bank-additional-full.csv",
+    "sha256": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8"
+  },
+  "ames": {
+    "file": "data/raw/ames_openml_42165.csv",
+    "sha256": "b214efc1b289b5675b9f84316549c2a3f44cfaaa1f51ea2f4d0bcdd34fe33882"
+  }
+}

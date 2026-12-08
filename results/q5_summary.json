@@ -1,0 +1,135 @@
+{
+  "candidates": {
+    "LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "NaiveBayes": [
+      "GaussianNB",
+      {
+        "var_smoothing": 0.01,
+        "with_onehot": true
+      }
+    ],
+    "kNN": [
+      "kNN",
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      }
+    ],
+    "DecisionTree": [
+      "DecisionTree",
+      {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "RandomForest": [
+      "RandomForest",
+      {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "max_features": 0.1,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      }
+    ],
+    "AdaBoost": [
+      "AdaBoost",
+      {
+        "n_estimators": 10,
+        "learning_rate": 0.5,
+        "balanced": true
+      }
+    ],
+    "GradientBoosting": [
+      "GradientBoosting",
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "balanced": true
+      }
+    ]
+  },
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "simplicity": 0.1
+  },
+  "rubric": {
+    "LogisticRegression": {
+      "interpretability": 5,
+      "simplicity": 5
+    },
+    "NaiveBayes": {
+      "interpretability": 4,
+      "simplicity": 5
+    },
+    "kNN": {
+      "interpretability": 2,
+      "simplicity": 4
+    },
+    "DecisionTree": {
+      "interpretability": 4,
+      "simplicity": 4
+    },
+    "RandomForest": {
+      "interpretability": 2,
+      "simplicity": 3
+    },
+    "AdaBoost": {
+      "interpretability": 2,
+      "simplicity": 3
+    },
+    "GradientBoosting": {
+      "interpretability": 1,
+      "simplicity": 2
+    }
+  },
+  "bootstrap": [
+    {
+      "model_A": "RandomForest",
+      "model_B": "LogisticRegression",
+      "observed_diff": 0.032239844309070675,
+      "ci95_low": 0.02311928358170946,
+      "ci95_high": 0.04121063473085285,
+      "share_resamples_diff_le_0": 0.0,
+      "sampling_unit": "validation row",
+      "resamples": 2000
+    },
+    {
+      "model_A": "RandomForest",
+      "model_B": "LogisticRegression",
+      "observed_diff": 0.032239844309070675,
+      "ci95_low": 0.0020871280899515485,
+      "ci95_high": 0.06017470490399341,
+      "share_resamples_diff_le_0": 0.0145,
+      "sampling_unit": "block of ~164 consecutive validation rows (time order), 50 blocks",
+      "resamples": 2000
+    }
+  ],
+  "temporal_sensitivity": {
+    "fit_rows": 24705,
+    "eval_rows": 8235,
+    "fit_positive_rate": 0.0630641570532281,
+    "eval_positive_rate": 0.261445051608986
+  },
+  "selected": "DecisionTree",
+  "dirichlet_wins": {
+    "NaiveBayes": 0.5151,
+    "DecisionTree": 0.3484,
+    "LogisticRegression": 0.0779,
+    "AdaBoost": 0.0529,
+    "RandomForest": 0.0057
+  }
+}

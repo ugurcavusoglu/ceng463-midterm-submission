@@ -1,0 +1,51 @@
+{
+  "raw_rows": 41188,
+  "raw_columns": 21,
+  "exact_duplicates": 12,
+  "rows_after_dedup": 41176,
+  "positive_rate": 0.11266271614532737,
+  "split_sizes": {
+    "train": 24705,
+    "val": 8235,
+    "test": 8236
+  },
+  "split_positive_rate": {
+    "train": 0.11264926128314107,
+    "val": 0.11268973891924712,
+    "test": 0.11267605633802817
+  },
+  "default_yes_rows_per_split": {
+    "train": 2,
+    "val": 1,
+    "test": 0
+  },
+  "train_positive_rate_by_row_order_decile": [
+    0.0299,
+    0.034,
+    0.0417,
+    0.0567,
+    0.0591,
+    0.0575,
+    0.1113,
+    0.1211,
+    0.153,
+    0.4623
+  ],
+  "rows_sharing_an_input_vector_with_train": {
+    "val": 502,
+    "test": 487
+  },
+  "distinct_input_vectors": 39167
+}
+        setting   sampling     mean       p95     worst
+      full data     random 0.347049  0.714359  1.119885
+      full data stratified 0.002702  0.002702  0.002702
+subsample n=200     random 4.981000 10.025000 16.000000
+subsample n=200 stratified 0.690000  1.500000  1.500000
+                                             procedure validity  cv_macro_f1  cv_macro_f1_sd  cv_roc_auc  cv_roc_auc_sd  cv_pr_auc  cv_pr_auc_sd  val_macro_f1  val_roc_auc  val_pr_auc
+                                     V0 valid pipeline    valid       0.6524          0.0085      0.7936         0.0108     0.4569        0.0249        0.6404       0.7981      0.4650
+L1 INVALID: preprocessing fitted on TRAIN + VALIDATION  INVALID       0.6514          0.0095      0.7936         0.0109     0.4569        0.0250        0.6407       0.7981      0.4648
+           L2 INVALID: post-outcome feature 'duration'  INVALID       0.7370          0.0059      0.9351         0.0034     0.6010        0.0176        0.7292       0.9370      0.5996
+                                         procedure validity  repeats  cv_macro_f1  cv_macro_f1_sd  cv_roc_auc  cv_roc_auc_sd  cv_pr_auc  cv_pr_auc_sd
+ L3 valid: selection inside each fold (noise only)    valid       20       0.4914          0.0336      0.5025         0.0830     0.1919        0.0574
+L3 INVALID: selection on all 200 rows (noise only)  INVALID       20       0.8667          0.0531      0.9719         0.0202     0.8868        0.0680

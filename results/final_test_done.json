@@ -1,0 +1,38 @@
+{
+  "first_run_utc": "2026-12-06T15:46:09+00:00",
+  "frozen_sha256": {
+    "results/q2_final_params.json": "869e186183ca26bfd8195c2a22a0a08cb81a4e6e33668d7db3ad3be87aa72ecb",
+    "results/q4_final_params.json": "cc023fc10b22b2f8a123635943bdf15fd58a3acff963e295f4d48d8c686f7c70",
+    "results/q5_frozen_selection.json": "98aec240e0f9cef528ddca248b7720a2c59927d1941e22e4fc7ca4b9ddcc7594",
+    "results/q3_final_params.json": "f15a6232a73825bce41f53b45a8ceb00cabff854dbb8fccefc70b8304feb0e4b",
+    "results/tables/q5_multicriteria.csv": "9310a8af2abae9bd820013a8aff9f357a36b2967b87ddd2189cb02a1a7f319c6",
+    "results/tables/q5_cost.csv": "2405ae7ff60051d980c64ebe6c124f47901341e65e7a722a47fbac0fe9d89135",
+    "results/splits_bank.json": "10dc2ef4c4b1ffda75ca2bc213ebb2363d666bb9fea164ec90d19233e3b51a65",
+    "results/splits_ames.json": "23bf2da06b8651d05ce9168c642bd322c9506212cf8c6851cde070422a35b725",
+    "data/raw/MANIFEST.json": "b8aeb0cc333767d4083ade569fbcae142c84eeb481489afbf09f7ae6c896ecf5",
+    "data/raw/bank-additional-full.csv": "74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8",
+    "data/raw/ames_openml_42165.csv": "b214efc1b289b5675b9f84316549c2a3f44cfaaa1f51ea2f4d0bcdd34fe33882",
+    "results/environment.json": "7dcda96ed346e51ef040f3a179e85533e60ae6726f3f44c257f5907a2e08b3d5",
+    "src/common.py": "bf19b31a732d78d2b68f307939ac71e3ce3b65b5bcd3626fb7f97424a6d0d81c",
+    "src/environment.py": "55cdeafb6483d079d66bf62a672eb4d7a1e3fcdafc43574499bbe94fa758e8b1",
+    "src/final_test.py": "221d328fc3321bc617379310605e657303f4ee7aa58b0d321c52236bf59a95db",
+    "src/get_data.py": "9609beca6eee458e782bd3d8c4a957b9964efb5d5eec6194669f33165e948b01",
+    "src/models.py": "439cad5b2e8e262b1648345e073a3a7384d4480f2df1c6107e85e8ec7a32ad10",
+    "src/q1_data_prep.py": "46fe58b1d4440bee1d28389cc88678f2750b3e9db4207ca43418ff1ab61c6820",
+    "src/q2_classification.py": "23235002c351e659f6aaba622de244a2d97945e017b83fbcee3e0df65c456cc5",
+    "src/q3_regression.py": "2af28616fab18e6d8eb927c3eec1bbaa24284f0a87b912613a778ba158e8ec95",
+    "src/q4_trees_ensembles.py": "8e642ee1fe8c28cf1d74e23061e53bfc1fa7b975321b50176ae27dde21bcafef",
+    "src/q5_model_selection.py": "957058898499dfd9e481e7f466d120e26d79046b018138fd4281a115bcfe15f1"
+  },
+  "completed_utc": "2026-12-06T15:46:22+00:00",
+  "outputs_sha256": {
+    "results/final_test_summary.json": "0d717228614fa380c9401ea49e3cd6574ac15f7e6ecfc88d80b27e96ed3204da",
+    "results/tables/final_test_classification.csv": "01a85355647cd27ad579faeb3f80cf397ed254e8e9cd01771edfe7db2a59f26d",
+    "results/tables/final_test_classification.tex": "e549906a70765c4c677410d0e38787a4b38d34f8bde9a6fba7caf9ddea689fef",
+    "results/tables/final_test_selected_ci.csv": "8cf314c7702e256c7b06d555523a69f2f10b6f524f34bdc4bd52dd615d166406",
+    "results/tables/final_test_selected_ci.tex": "35ebb8425f0c42d1043a94dd3721d834b2e86f5357118ba5d1101ad710436ea0",
+    "results/tables/final_test_regression.csv": "d4b02a94b2a9bbdd40bb2fac8574dace17c14fb6831db24e2509c8b6e86bbd8b",
+    "results/tables/final_test_regression.tex": "7543395598622405bc4bbe9f3637e7979620fedffc0bcb6f15edf346a580f2cd",
+    "results/figures/final_test_confusion_selected.pdf": "89e43911c23a450557d65d08aea314a949a0c6f54025cf7526ab0c252406747c"
+  }
+}

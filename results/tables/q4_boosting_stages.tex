@@ -1,0 +1,50 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+model & learning\_rate & n\_estimators & train & validation \\
+\midrule
+AdaBoost & 0.100 & 10 & 0.695 & 0.709 \\
+AdaBoost & 0.100 & 50 & 0.698 & 0.711 \\
+AdaBoost & 0.100 & 100 & 0.594 & 0.596 \\
+AdaBoost & 0.100 & 200 & 0.680 & 0.682 \\
+AdaBoost & 0.100 & 300 & 0.680 & 0.682 \\
+AdaBoost & 0.100 & 500 & 0.680 & 0.682 \\
+AdaBoost & 0.500 & 10 & 0.698 & 0.711 \\
+AdaBoost & 0.500 & 50 & 0.626 & 0.628 \\
+AdaBoost & 0.500 & 100 & 0.671 & 0.673 \\
+AdaBoost & 0.500 & 200 & 0.667 & 0.669 \\
+AdaBoost & 0.500 & 300 & 0.666 & 0.668 \\
+AdaBoost & 0.500 & 500 & 0.667 & 0.669 \\
+AdaBoost & 1.000 & 10 & 0.629 & 0.633 \\
+AdaBoost & 1.000 & 50 & 0.660 & 0.664 \\
+AdaBoost & 1.000 & 100 & 0.672 & 0.675 \\
+AdaBoost & 1.000 & 200 & 0.680 & 0.678 \\
+AdaBoost & 1.000 & 300 & 0.680 & 0.678 \\
+AdaBoost & 1.000 & 500 & 0.680 & 0.678 \\
+GradientBoosting & 0.050 & 10 & 0.683 & 0.684 \\
+GradientBoosting & 0.050 & 50 & 0.683 & 0.682 \\
+GradientBoosting & 0.050 & 100 & 0.687 & 0.690 \\
+GradientBoosting & 0.050 & 200 & 0.695 & 0.696 \\
+GradientBoosting & 0.050 & 300 & 0.697 & 0.696 \\
+GradientBoosting & 0.050 & 500 & 0.703 & 0.693 \\
+GradientBoosting & 0.100 & 10 & 0.683 & 0.683 \\
+GradientBoosting & 0.100 & 50 & 0.686 & 0.688 \\
+GradientBoosting & 0.100 & 100 & 0.695 & 0.697 \\
+GradientBoosting & 0.100 & 200 & 0.699 & 0.693 \\
+GradientBoosting & 0.100 & 300 & 0.706 & 0.695 \\
+GradientBoosting & 0.100 & 500 & 0.714 & 0.690 \\
+GradientBoosting & 0.200 & 10 & 0.685 & 0.685 \\
+GradientBoosting & 0.200 & 50 & 0.694 & 0.695 \\
+GradientBoosting & 0.200 & 100 & 0.701 & 0.691 \\
+GradientBoosting & 0.200 & 200 & 0.712 & 0.691 \\
+GradientBoosting & 0.200 & 300 & 0.719 & 0.690 \\
+GradientBoosting & 0.200 & 500 & 0.730 & 0.688 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Boosting: Macro-F1 after n estimators, per learning rate (staged predictions).}
+\label{tab:q4_boosting_stages}
+\end{table}

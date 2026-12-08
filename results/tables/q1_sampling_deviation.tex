@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+setting & sampling & mean & p95 & worst \\
+\midrule
+full data & random & 0.347 & 0.714 & 1.120 \\
+full data & stratified & 0.003 & 0.003 & 0.003 \\
+subsample n=200 & random & 4.981 & 10.025 & 16.000 \\
+subsample n=200 & stratified & 0.690 & 1.500 & 1.500 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Largest absolute deviation (percentage points) of a split's positive rate from the positive rate of the data being split (the full data, or each 200-row subsample), over 500 seeds.}
+\label{tab:q1_sampling_deviation}
+\end{table}

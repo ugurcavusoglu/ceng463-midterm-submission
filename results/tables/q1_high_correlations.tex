@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+feature\_a & feature\_b & pearson\_r \\
+\midrule
+emp.var.rate & euribor3m & 0.972 \\
+emp.var.rate & nr.employed & 0.907 \\
+euribor3m & nr.employed & 0.945 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Numeric feature pairs with |r| \textgreater{}= 0.8 (raw file).}
+\label{tab:q1_high_correlations}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+permuted & macro\_f1\_drop & sd \\
+\midrule
+emp.var.rate & 0.006 & 0.001 \\
+cons.price.idx & 0.000 & 0.001 \\
+cons.conf.idx & 0.005 & 0.001 \\
+euribor3m & 0.015 & 0.002 \\
+nr.employed & 0.016 & 0.002 \\
+all five jointly & 0.160 & 0.006 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Random forest on VALIDATION: Macro-F1 drop when each economic indicator is permuted alone vs all five jointly (10 repeats).}
+\label{tab:q4_importance_correlated_group}
+\end{table}

@@ -1,0 +1,2 @@
+# Keep every file byte-identical on checkout: final_test.py verifies SHA-256 hashes of src/, results/ and data/.
+* -text

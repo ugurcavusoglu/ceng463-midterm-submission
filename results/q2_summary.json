@@ -1,0 +1,33 @@
+{
+  "finals": {
+    "Dummy": [
+      "Dummy",
+      {}
+    ],
+    "LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "NaiveBayes": [
+      "GaussianNB",
+      {
+        "var_smoothing": 0.01,
+        "with_onehot": true
+      }
+    ],
+    "kNN": [
+      "kNN",
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      }
+    ]
+  },
+  "error_analysis_model": "LogisticRegression",
+  "n_val_errors": 1360,
+  "threshold_oof": 0.23,
+  "regime_cut_nr_employed": 5076.25
+}

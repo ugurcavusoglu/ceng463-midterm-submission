@@ -1,0 +1,162 @@
+{
+  "classification": {
+    "selected": "DecisionTree",
+    "ci": {
+      "model": "DecisionTree",
+      "test_macro_f1": 0.6920662184752043,
+      "ci95_low": 0.6782272242664931,
+      "ci95_high": 0.7055546787826619,
+      "resamples": 2000,
+      "sampling_unit": "test example (row)"
+    },
+    "table": [
+      {
+        "model": "RandomForest",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.711716586689821,
+        "test_accuracy": 0.8624332200097135,
+        "test_macro_f1": 0.6951472737462673,
+        "test_roc_auc": 0.777510150661533,
+        "test_pr_auc": 0.4222722366916305,
+        "test_recall_yes": 0.5398706896551724,
+        "test_recall_no": 0.9033935413245758
+      },
+      {
+        "model": "DecisionTree",
+        "selected": "yes",
+        "repeated_cv_macro_f1 (TRAIN)": 0.7073441227009997,
+        "test_accuracy": 0.8542982030111704,
+        "test_macro_f1": 0.6920662184752043,
+        "test_roc_auc": 0.7681472565492705,
+        "test_pr_auc": 0.40828857945702257,
+        "test_recall_yes": 0.5700431034482759,
+        "test_recall_no": 0.8903940886699507
+      },
+      {
+        "model": "AdaBoost",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.697921364849723,
+        "test_accuracy": 0.8664400194269063,
+        "test_macro_f1": 0.6834416457959543,
+        "test_roc_auc": 0.7429257969537398,
+        "test_pr_auc": 0.33296474514553154,
+        "test_recall_yes": 0.4709051724137931,
+        "test_recall_no": 0.9166666666666666
+      },
+      {
+        "model": "NaiveBayes",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.6787339935168387,
+        "test_accuracy": 0.8644973288003885,
+        "test_macro_f1": 0.6695344909040313,
+        "test_roc_auc": 0.7495172390200631,
+        "test_pr_auc": 0.3613250536252935,
+        "test_recall_yes": 0.42780172413793105,
+        "test_recall_no": 0.9199507389162561
+      },
+      {
+        "model": "GradientBoosting",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.6900516731803472,
+        "test_accuracy": 0.8224866440019427,
+        "test_macro_f1": 0.6669821030943893,
+        "test_roc_auc": 0.7876874274531452,
+        "test_pr_auc": 0.45086929714874757,
+        "test_recall_yes": 0.6174568965517241,
+        "test_recall_no": 0.8485221674876847
+      },
+      {
+        "model": "LogisticRegression",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.679381998798,
+        "test_accuracy": 0.8182370082564352,
+        "test_macro_f1": 0.6593277938638511,
+        "test_roc_auc": 0.7727491895985504,
+        "test_pr_auc": 0.41416530170313887,
+        "test_recall_yes": 0.6002155172413793,
+        "test_recall_no": 0.8459222769567597
+      },
+      {
+        "model": "kNN",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": 0.6651225322889317,
+        "test_accuracy": 0.8878096163186012,
+        "test_macro_f1": 0.6536426474186445,
+        "test_roc_auc": 0.7197809910726081,
+        "test_pr_auc": 0.3128733148716898,
+        "test_recall_yes": 0.29094827586206895,
+        "test_recall_no": 0.9636015325670498
+      },
+      {
+        "model": "Dummy",
+        "selected": "",
+        "repeated_cv_macro_f1 (TRAIN)": null,
+        "test_accuracy": 0.8873239436619719,
+        "test_macro_f1": 0.4701492537313433,
+        "test_roc_auc": 0.5,
+        "test_pr_auc": 0.11267605633802817,
+        "test_recall_yes": 0.0,
+        "test_recall_no": 1.0
+      }
+    ]
+  },
+  "regression": {
+    "test_rows_over_4000_sqft": 0,
+    "table": [
+      {
+        "model": "Dummy",
+        "MAE_usd": 55024.376181248204,
+        "RMSE_usd": 77948.69928025833,
+        "R2": -0.02864176604362667,
+        "RMSE_log": 0.41471733659494175,
+        "RMSE_usd (<=4000 sq ft)": 77948.69928025833,
+        "R2 (<=4000 sq ft)": -0.02864176604362667
+      },
+      {
+        "model": "OLS",
+        "MAE_usd": 16138.639896850173,
+        "RMSE_usd": 28484.40858710557,
+        "R2": 0.8626398291176465,
+        "RMSE_log": 0.13954799232329437,
+        "RMSE_usd (<=4000 sq ft)": 28484.40858710557,
+        "R2 (<=4000 sq ft)": 0.8626398291176465
+      },
+      {
+        "model": "Ridge",
+        "MAE_usd": 15830.719990945146,
+        "RMSE_usd": 23755.062612725007,
+        "R2": 0.9044658227403803,
+        "RMSE_log": 0.14171876301273437,
+        "RMSE_usd (<=4000 sq ft)": 23755.062612725007,
+        "R2 (<=4000 sq ft)": 0.9044658227403803
+      },
+      {
+        "model": "Lasso",
+        "MAE_usd": 15791.943907109453,
+        "RMSE_usd": 23963.238558634923,
+        "R2": 0.9027840708309041,
+        "RMSE_log": 0.1418224409284199,
+        "RMSE_usd (<=4000 sq ft)": 23963.238558634923,
+        "R2 (<=4000 sq ft)": 0.9027840708309041
+      },
+      {
+        "model": "DecisionTree",
+        "MAE_usd": 25933.54464452416,
+        "RMSE_usd": 35534.897913678906,
+        "R2": 0.7862251781714146,
+        "RMSE_log": 0.20823881525233595,
+        "RMSE_usd (<=4000 sq ft)": 35534.897913678906,
+        "R2 (<=4000 sq ft)": 0.7862251781714146
+      },
+      {
+        "model": "RandomForest",
+        "MAE_usd": 16285.546658259944,
+        "RMSE_usd": 24309.357498199322,
+        "R2": 0.8999554650229236,
+        "RMSE_log": 0.1552324968756474,
+        "RMSE_usd (<=4000 sq ft)": 24309.357498199322,
+        "R2 (<=4000 sq ft)": 0.8999554650229236
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+model_A,model_B,observed_diff,ci95_low,ci95_high,share_resamples_diff_le_0,sampling_unit,resamples
+RandomForest,LogisticRegression,0.032239844309070675,0.02311928358170946,0.04121063473085285,0.0,validation row,2000
+RandomForest,LogisticRegression,0.032239844309070675,0.0020871280899515485,0.06017470490399341,0.0145,"block of ~164 consecutive validation rows (time order), 50 blocks",2000

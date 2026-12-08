@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & params & cv\_macro\_f1 & cv\_macro\_f1\_sd & train\_macro\_f1 & cv\_roc\_auc & fit\_time\_s \\
+\midrule
+AdaBoost & \{n\_estimators: 10, learning\_rate: 0.5, balanced: true\} & 0.698 & 0.012 & 0.698 & 0.766 & 0.159 \\
+DecisionTree & \{criterion: gini, max\_depth: 5, min\_samples\_leaf: 50, ccp\_alpha: 0.0, class\_weight: balanced\} & 0.711 & 0.009 & 0.712 & 0.786 & 0.092 \\
+GradientBoosting & \{n\_estimators: 100, learning\_rate: 0.1, max\_depth: 3, balanced: true\} & 0.691 & 0.010 & 0.697 & 0.799 & 2.389 \\
+RandomForest & \{n\_estimators: 100, max\_depth: 16, max\_features: 0.1, min\_samples\_leaf: 1, class\_weight: balanced\} & 0.714 & 0.008 & 0.890 & 0.788 & 1.089 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Best configuration per tree family (5-fold stratified CV on TRAIN, selected by mean Macro-F1); train\_macro\_f1 is the mean training-fold score.}
+\label{tab:q4_best_per_family}
+\end{table}

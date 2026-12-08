@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+predicted\_band & n & mean\_residual & sd\_residual \\
+\midrule
+(69368.025, 125251.247] & 59 & 2,104 & 13,256 \\
+(125251.247, 150039.29] & 58 & 666 & 13,380 \\
+(150039.29, 186595.005] & 58 & -5 & 12,572 \\
+(186595.005, 232378.288] & 58 & -2,911 & 18,805 \\
+(232378.288, 1770537.144] & 59 & -17,822 & 213,739 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Lasso VALIDATION residual mean and spread per predicted-price quintile (dollars).}
+\label{tab:q3_residuals_by_band}
+\end{table}

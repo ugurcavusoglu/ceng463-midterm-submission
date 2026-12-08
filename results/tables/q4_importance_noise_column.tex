@@ -1,0 +1,35 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+feature & impurity & impurity\_rank & permutation\_val & permutation\_sd & permutation\_rank \\
+\midrule
+euribor3m & 0.135 & 1 & 0.017 & 0.003 & 1 \\
+random\_noise & 0.097 & 2 & -0.000 & 0.002 & 20 \\
+age & 0.089 & 3 & 0.001 & 0.002 & 11 \\
+emp.var.rate & 0.086 & 4 & 0.013 & 0.004 & 3 \\
+nr.employed & 0.078 & 5 & 0.014 & 0.004 & 2 \\
+campaign & 0.051 & 6 & 0.002 & 0.002 & 9 \\
+job & 0.050 & 7 & -0.000 & 0.002 & 18 \\
+education & 0.046 & 8 & 0.002 & 0.002 & 10 \\
+cons.conf.idx & 0.046 & 9 & 0.005 & 0.002 & 7 \\
+cons.price.idx & 0.046 & 10 & 0.006 & 0.002 & 6 \\
+day\_of\_week & 0.041 & 11 & 0.001 & 0.002 & 12 \\
+poutcome & 0.036 & 12 & 0.001 & 0.001 & 16 \\
+month & 0.032 & 13 & 0.011 & 0.002 & 4 \\
+pdays & 0.030 & 14 & 0.001 & 0.001 & 15 \\
+contacted\_before & 0.025 & 15 & -0.000 & 0.001 & 19 \\
+marital & 0.025 & 16 & 0.001 & 0.002 & 13 \\
+contact & 0.023 & 17 & 0.009 & 0.003 & 5 \\
+housing & 0.018 & 18 & 0.001 & 0.001 & 14 \\
+default & 0.016 & 19 & 0.003 & 0.001 & 8 \\
+previous & 0.016 & 20 & -0.001 & 0.001 & 21 \\
+loan & 0.016 & 21 & 0.000 & 0.001 & 17 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Tuned random forest refitted with one added pure-noise column (draw 0): impurity importance (TRAIN) vs permutation importance (VALIDATION, 10 repeats, sd across repeats).}
+\label{tab:q4_importance_noise_column}
+\end{table}

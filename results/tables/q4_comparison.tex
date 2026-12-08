@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & accuracy & macro\_f1 & roc\_auc & pr\_auc & train\_s (1 core) & predict\_ms\_per\_1k \\
+\midrule
+DecisionTree & 0.865 & 0.709 & 0.793 & 0.437 & 0.087 & 1.582 \\
+RandomForest & 0.877 & 0.713 & 0.805 & 0.456 & 1.560 & 11.629 \\
+AdaBoost & 0.881 & 0.711 & 0.769 & 0.368 & 0.157 & 2.123 \\
+GradientBoosting & 0.848 & 0.697 & 0.810 & 0.480 & 2.594 & 2.203 \\
+Reference: LogisticRegression & 0.835 & 0.681 & 0.800 & 0.462 & 0.143 & 1.665 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Tree models vs the Q2 reference (the Q2 model with the best TRAIN CV Macro-F1) on VALIDATION (labels from predict). Times: one run on a single thread of an Apple M2 Pro.}
+\label{tab:q4_comparison}
+\end{table}

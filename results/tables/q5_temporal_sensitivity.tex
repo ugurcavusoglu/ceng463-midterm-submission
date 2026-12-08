@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+model & random\_split\_val\_macro\_f1 & later\_period\_macro\_f1 & later\_period\_predicted\_yes\_rate \\
+\midrule
+RandomForest & 0.713 & 0.611 & 0.156 \\
+kNN & 0.653 & 0.599 & 0.138 \\
+Dummy (all no) & 0.470 & 0.425 & 0.000 \\
+GradientBoosting & 0.697 & 0.410 & 0.747 \\
+DecisionTree & 0.709 & 0.332 & 0.886 \\
+NaiveBayes & 0.685 & 0.302 & 0.926 \\
+LogisticRegression & 0.681 & 0.242 & 0.970 \\
+AdaBoost & 0.711 & 0.207 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Sensitivity to temporal drift (development rows only): fitted on the earliest 75\% of TRAIN + VALIDATION in file order (24,705 rows, positive rate 0.063), scored on the latest 25\% (8,235 rows, positive rate 0.261). In the later rows euribor3m and nr.employed lie at or below the lowest values of the earlier rows.}
+\label{tab:q5_temporal_sensitivity}
+\end{table}

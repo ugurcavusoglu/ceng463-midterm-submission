@@ -1,0 +1,26 @@
+Preflight passed: 22 frozen inputs; candidates Dummy + ['LogisticRegression', 'NaiveBayes', 'kNN', 'DecisionTree', 'RandomForest', 'AdaBoost', 'GradientBoosting']; selected DecisionTree.
+Single TEST evaluation complete: outputs written and recorded in results/final_test_done.json.
+
+== final_test_classification
+             model selected  repeated_cv_macro_f1 (TRAIN)  test_accuracy  test_macro_f1  test_roc_auc  test_pr_auc  test_recall_yes  test_recall_no
+      RandomForest                                 0.7117         0.8624         0.6951        0.7775       0.4223           0.5399          0.9034
+      DecisionTree      yes                        0.7073         0.8543         0.6921        0.7681       0.4083           0.5700          0.8904
+          AdaBoost                                 0.6979         0.8664         0.6834        0.7429       0.3330           0.4709          0.9167
+        NaiveBayes                                 0.6787         0.8645         0.6695        0.7495       0.3613           0.4278          0.9200
+  GradientBoosting                                 0.6901         0.8225         0.6670        0.7877       0.4509           0.6175          0.8485
+LogisticRegression                                 0.6794         0.8182         0.6593        0.7727       0.4142           0.6002          0.8459
+               kNN                                 0.6651         0.8878         0.6536        0.7198       0.3129           0.2909          0.9636
+             Dummy                                    NaN         0.8873         0.4701        0.5000       0.1127           0.0000          1.0000
+
+== final_test_selected_ci
+       model  test_macro_f1  ci95_low  ci95_high  resamples      sampling_unit
+DecisionTree         0.6921    0.6782     0.7056       2000 test example (row)
+
+== final_test_regression
+       model    MAE_usd   RMSE_usd      R2  RMSE_log  RMSE_usd (<=4000 sq ft)  R2 (<=4000 sq ft)
+       Dummy 55024.3762 77948.6993 -0.0286    0.4147               77948.6993            -0.0286
+         OLS 16138.6399 28484.4086  0.8626    0.1395               28484.4086             0.8626
+       Ridge 15830.7200 23755.0626  0.9045    0.1417               23755.0626             0.9045
+       Lasso 15791.9439 23963.2386  0.9028    0.1418               23963.2386             0.9028
+DecisionTree 25933.5446 35534.8979  0.7862    0.2082               35534.8979             0.7862
+RandomForest 16285.5467 24309.3575  0.9000    0.1552               24309.3575             0.9000

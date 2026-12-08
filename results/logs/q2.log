@@ -1,0 +1,160 @@
+LogisticRegression   {'C': 0.001, 'class_weight': None} macroF1=0.6259
+LogisticRegression   {'C': 0.001, 'class_weight': 'balanced'} macroF1=0.6344
+LogisticRegression   {'C': 0.01, 'class_weight': None} macroF1=0.6311
+LogisticRegression   {'C': 0.01, 'class_weight': 'balanced'} macroF1=0.6675
+LogisticRegression   {'C': 0.1, 'class_weight': None} macroF1=0.6469
+LogisticRegression   {'C': 0.1, 'class_weight': 'balanced'} macroF1=0.6778
+LogisticRegression   {'C': 1.0, 'class_weight': None} macroF1=0.6524
+LogisticRegression   {'C': 1.0, 'class_weight': 'balanced'} macroF1=0.6786
+LogisticRegression   {'C': 10.0, 'class_weight': None} macroF1=0.6526
+LogisticRegression   {'C': 10.0, 'class_weight': 'balanced'} macroF1=0.6793
+LogisticRegression   {'C': 100.0, 'class_weight': None} macroF1=0.6531
+LogisticRegression   {'C': 100.0, 'class_weight': 'balanced'} macroF1=0.6791
+LogisticRegression   {'C': 1000.0, 'class_weight': None} macroF1=0.6536
+LogisticRegression   {'C': 1000.0, 'class_weight': 'balanced'} macroF1=0.6791
+BernoulliNB          {'alpha': 0.0001, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 0.0001, 'n_bins': 5} macroF1=0.6496
+BernoulliNB          {'alpha': 0.0001, 'n_bins': 10} macroF1=0.6619
+BernoulliNB          {'alpha': 0.0001, 'n_bins': 20} macroF1=0.6635
+BernoulliNB          {'alpha': 0.001, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 0.001, 'n_bins': 5} macroF1=0.6496
+BernoulliNB          {'alpha': 0.001, 'n_bins': 10} macroF1=0.6619
+BernoulliNB          {'alpha': 0.001, 'n_bins': 20} macroF1=0.6635
+BernoulliNB          {'alpha': 0.01, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 0.01, 'n_bins': 5} macroF1=0.6496
+BernoulliNB          {'alpha': 0.01, 'n_bins': 10} macroF1=0.6619
+BernoulliNB          {'alpha': 0.01, 'n_bins': 20} macroF1=0.6635
+BernoulliNB          {'alpha': 0.1, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 0.1, 'n_bins': 5} macroF1=0.6496
+BernoulliNB          {'alpha': 0.1, 'n_bins': 10} macroF1=0.6619
+BernoulliNB          {'alpha': 0.1, 'n_bins': 20} macroF1=0.6635
+BernoulliNB          {'alpha': 1.0, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 1.0, 'n_bins': 5} macroF1=0.6495
+BernoulliNB          {'alpha': 1.0, 'n_bins': 10} macroF1=0.6617
+BernoulliNB          {'alpha': 1.0, 'n_bins': 20} macroF1=0.6635
+BernoulliNB          {'alpha': 10.0, 'n_bins': 3} macroF1=0.5956
+BernoulliNB          {'alpha': 10.0, 'n_bins': 5} macroF1=0.6513
+BernoulliNB          {'alpha': 10.0, 'n_bins': 10} macroF1=0.6617
+BernoulliNB          {'alpha': 10.0, 'n_bins': 20} macroF1=0.6637
+GaussianNB           {'var_smoothing': 1e-09, 'with_onehot': True} macroF1=0.6612
+GaussianNB           {'var_smoothing': 1e-09, 'with_onehot': False} macroF1=0.6660
+GaussianNB           {'var_smoothing': 1e-06, 'with_onehot': True} macroF1=0.6736
+GaussianNB           {'var_smoothing': 1e-06, 'with_onehot': False} macroF1=0.6658
+GaussianNB           {'var_smoothing': 0.001, 'with_onehot': True} macroF1=0.6774
+GaussianNB           {'var_smoothing': 0.001, 'with_onehot': False} macroF1=0.6658
+GaussianNB           {'var_smoothing': 0.01, 'with_onehot': True} macroF1=0.6789
+GaussianNB           {'var_smoothing': 0.01, 'with_onehot': False} macroF1=0.6656
+GaussianNB           {'var_smoothing': 0.1, 'with_onehot': True} macroF1=0.6667
+GaussianNB           {'var_smoothing': 0.1, 'with_onehot': False} macroF1=0.6618
+kNN                  {'n_neighbors': 1, 'weights': 'uniform'} macroF1=0.6336
+kNN                  {'n_neighbors': 1, 'weights': 'distance'} macroF1=0.6336
+kNN                  {'n_neighbors': 3, 'weights': 'uniform'} macroF1=0.6628
+kNN                  {'n_neighbors': 3, 'weights': 'distance'} macroF1=0.6563
+kNN                  {'n_neighbors': 5, 'weights': 'uniform'} macroF1=0.6650
+kNN                  {'n_neighbors': 5, 'weights': 'distance'} macroF1=0.6604
+kNN                  {'n_neighbors': 9, 'weights': 'uniform'} macroF1=0.6581
+kNN                  {'n_neighbors': 9, 'weights': 'distance'} macroF1=0.6569
+kNN                  {'n_neighbors': 15, 'weights': 'uniform'} macroF1=0.6583
+kNN                  {'n_neighbors': 15, 'weights': 'distance'} macroF1=0.6594
+kNN                  {'n_neighbors': 31, 'weights': 'uniform'} macroF1=0.6557
+kNN                  {'n_neighbors': 31, 'weights': 'distance'} macroF1=0.6580
+kNN                  {'n_neighbors': 51, 'weights': 'uniform'} macroF1=0.6517
+kNN                  {'n_neighbors': 51, 'weights': 'distance'} macroF1=0.6524
+kNN                  {'n_neighbors': 101, 'weights': 'uniform'} macroF1=0.6469
+kNN                  {'n_neighbors': 101, 'weights': 'distance'} macroF1=0.6493
+{
+  "finals": {
+    "Dummy": [
+      "Dummy",
+      {}
+    ],
+    "LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "NaiveBayes": [
+      "GaussianNB",
+      {
+        "var_smoothing": 0.01,
+        "with_onehot": true
+      }
+    ],
+    "kNN": [
+      "kNN",
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      }
+    ]
+  },
+  "error_analysis_model": "LogisticRegression",
+  "n_val_errors": 1360,
+  "threshold_oof": 0.23,
+  "regime_cut_nr_employed": 5076.25
+}
+
+== q2_best_per_family
+             model                                       params  cv_macro_f1  cv_macro_f1_sd  cv_accuracy  cv_roc_auc  cv_pr_auc  fit_time_s
+       BernoulliNB                {"alpha": 10.0, "n_bins": 20}       0.6637          0.0089       0.8157      0.7860     0.4127      0.0705
+        GaussianNB {"var_smoothing": 0.01, "with_onehot": true}       0.6789          0.0083       0.8678      0.7789     0.3919      0.0657
+LogisticRegression      {"C": 10.0, "class_weight": "balanced"}       0.6793          0.0102       0.8303      0.7942     0.4538      0.1532
+               kNN     {"n_neighbors": 5, "weights": "uniform"}       0.6650          0.0093       0.8937      0.7297     0.3333      0.0479
+
+== q2_validation_metrics
+             model  accuracy  macro_f1  roc_auc  pr_auc  precision_no  recall_no  f1_no  precision_yes  recall_yes  f1_yes  fit_s  predict_s
+             Dummy    0.8873    0.4701   0.5000  0.1127        0.8873     1.0000 0.9403         0.0000      0.0000  0.0000 0.0546     0.0396
+LogisticRegression    0.8349    0.6808   0.8000  0.4620        0.9472     0.8619 0.9026         0.3638      0.6218  0.4590 0.1180     0.0396
+        NaiveBayes    0.8729    0.6846   0.7779  0.3863        0.9294     0.9272 0.9283         0.4370      0.4450  0.4410 0.0582     0.0427
+               kNN    0.8894    0.6532   0.7314  0.3248        0.9140     0.9662 0.9394         0.5166      0.2845  0.3669 0.0477     0.5966
+
+== q2_imbalance
+                               setting  accuracy  macro_f1  recall_no  recall_yes  precision_yes  FN   FP
+                  LR, no class weights    0.8995    0.6405     0.9851      0.2252         0.6572 719  109
+             LR, class_weight=balanced    0.8349    0.6808     0.8619      0.6218         0.3638 351 1009
+            NB, original training data    0.8729    0.6846     0.9272      0.4450         0.4370 515  532
+ NB, training-only random oversampling    0.8523    0.6737     0.8972      0.4989         0.3814 465  751
+           kNN, original training data    0.8894    0.6532     0.9662      0.2845         0.5166 664  247
+kNN, training-only random oversampling    0.7787    0.6156     0.8059      0.5647         0.2698 404 1418
+
+== q2_threshold
+                                      setting  threshold  accuracy  macro_f1  recall_yes  precision_yes
+               LR (no weights), threshold 0.5       0.50    0.8995    0.6405      0.2252         0.6572
+LR (no weights), threshold tuned on TRAIN OOF       0.23    0.8803    0.7192      0.5453         0.4729
+
+== q2_error_categories
+                                                                  category  count  share_of_errors
+               FP: cellular contact in low-interest period (euribor3m < 2)    442           0.3250
+                     FP: contact in low-employment period (high base rate)    433           0.3184
+FN: pdays=999 (no previous-campaign contact day) in high-employment period    351           0.2581
+                          FP: previous campaign succeeded, client declined    102           0.0750
+                                                                 FP: other     32           0.0235
+
+== q2_error_segments
+               segment    n  positive_rate  error_rate  recall_yes
+regime=high employment 7280         0.0647      0.1184      0.2548
+ regime=low employment  955         0.4785      0.5215      1.0000
+      poutcome=failure  836         0.1423      0.2978      0.7731
+  poutcome=nonexistent 7122         0.0890      0.1417      0.4890
+      poutcome=success  277         0.6318      0.3682      1.0000
+      contact=cellular 5145         0.1502      0.2206      0.6701
+     contact=telephone 3090         0.0502      0.0728      0.3806
+    contacted_before=0 7932         0.0930      0.1572      0.5244
+    contacted_before=1  303         0.6271      0.3729      1.0000
+
+== q2_error_examples
+  row  true  p_yes                                                                   category  age           job   contact month  campaign  contacted_before    poutcome  nr.employed  euribor3m
+ 1607     1 0.0710 FN: pdays=999 (no previous-campaign contact day) in high-employment period   32       unknown telephone   may         4                 0 nonexistent       5191.0      4.855
+17651     1 0.1286 FN: pdays=999 (no previous-campaign contact day) in high-employment period   50        admin. telephone   jul        17                 0 nonexistent       5228.1      4.962
+  388     1 0.1338 FN: pdays=999 (no previous-campaign contact day) in high-employment period   28       unknown telephone   may         1                 0 nonexistent       5191.0      4.857
+ 5730     1 0.1403 FN: pdays=999 (no previous-campaign contact day) in high-employment period   41    unemployed telephone   may         4                 0 nonexistent       5191.0      4.857
+21389     1 0.1415 FN: pdays=999 (no previous-campaign contact day) in high-employment period   58       unknown  cellular   aug        10                 0 nonexistent       5228.1      4.963
+ 4166     1 0.1502 FN: pdays=999 (no previous-campaign contact day) in high-employment period   52      services telephone   may         5                 0 nonexistent       5191.0      4.858
+39288     0 0.9796                           FP: previous campaign succeeded, client declined   33 self-employed  cellular   mar         1                 1     success       5008.7      0.644
+39289     0 0.9764                           FP: previous campaign succeeded, client declined   37    technician  cellular   mar         1                 1     success       5008.7      0.644
+40012     0 0.9763                           FP: previous campaign succeeded, client declined   37        admin.  cellular   jul         2                 1     success       4991.6      0.790
+39231     0 0.9756                           FP: previous campaign succeeded, client declined   39        admin.  cellular   mar         1                 1     success       5008.7      0.650
+38340     0 0.9747                           FP: previous campaign succeeded, client declined   34    management  cellular   oct         1                 1     success       5017.5      0.739
+37907     0 0.9715                           FP: previous campaign succeeded, client declined   25        admin.  cellular   sep         1                 1     success       5017.5      0.809

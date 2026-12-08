@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+procedure & validity & cv\_macro\_f1 & cv\_macro\_f1\_sd & cv\_roc\_auc & cv\_roc\_auc\_sd & cv\_pr\_auc & cv\_pr\_auc\_sd & val\_macro\_f1 & val\_roc\_auc & val\_pr\_auc \\
+\midrule
+V0 valid pipeline & valid & 0.652 & 0.008 & 0.794 & 0.011 & 0.457 & 0.025 & 0.640 & 0.798 & 0.465 \\
+L1 INVALID: preprocessing fitted on TRAIN + VALIDATION & INVALID & 0.651 & 0.010 & 0.794 & 0.011 & 0.457 & 0.025 & 0.641 & 0.798 & 0.465 \\
+L2 INVALID: post-outcome feature 'duration' & INVALID & 0.737 & 0.006 & 0.935 & 0.003 & 0.601 & 0.018 & 0.729 & 0.937 & 0.600 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Controlled leakage demonstration (logistic regression). cv\_* columns: 5-fold stratified CV on TRAIN (sd across folds); val\_* columns: fitted on TRAIN, scored on VALIDATION. L1 fits its preprocessing on TRAIN + VALIDATION. INVALID rows are deliberately wrong and shown only to illustrate leakage. pr\_auc = average precision.}
+\label{tab:q1_leakage_demo}
+\end{table}

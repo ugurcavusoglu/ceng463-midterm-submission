@@ -1,0 +1,224 @@
+CV LogisticRegression: 0.6794
+CV NaiveBayes: 0.6787
+CV kNN: 0.6651
+CV DecisionTree: 0.7073
+CV RandomForest: 0.7117
+CV AdaBoost: 0.6979
+CV GradientBoosting: 0.6901
+{
+  "candidates": {
+    "LogisticRegression": [
+      "LogisticRegression",
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "NaiveBayes": [
+      "GaussianNB",
+      {
+        "var_smoothing": 0.01,
+        "with_onehot": true
+      }
+    ],
+    "kNN": [
+      "kNN",
+      {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      }
+    ],
+    "DecisionTree": [
+      "DecisionTree",
+      {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 50,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "RandomForest": [
+      "RandomForest",
+      {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "max_features": 0.1,
+        "min_samples_leaf": 1,
+        "class_weight": "balanced"
+      }
+    ],
+    "AdaBoost": [
+      "AdaBoost",
+      {
+        "n_estimators": 10,
+        "learning_rate": 0.5,
+        "balanced": true
+      }
+    ],
+    "GradientBoosting": [
+      "GradientBoosting",
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "balanced": true
+      }
+    ]
+  },
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "simplicity": 0.1
+  },
+  "rubric": {
+    "LogisticRegression": {
+      "interpretability": 5,
+      "simplicity": 5
+    },
+    "NaiveBayes": {
+      "interpretability": 4,
+      "simplicity": 5
+    },
+    "kNN": {
+      "interpretability": 2,
+      "simplicity": 4
+    },
+    "DecisionTree": {
+      "interpretability": 4,
+      "simplicity": 4
+    },
+    "RandomForest": {
+      "interpretability": 2,
+      "simplicity": 3
+    },
+    "AdaBoost": {
+      "interpretability": 2,
+      "simplicity": 3
+    },
+    "GradientBoosting": {
+      "interpretability": 1,
+      "simplicity": 2
+    }
+  },
+  "bootstrap": [
+    {
+      "model_A": "RandomForest",
+      "model_B": "LogisticRegression",
+      "observed_diff": 0.032239844309070675,
+      "ci95_low": 0.02311928358170946,
+      "ci95_high": 0.04121063473085285,
+      "share_resamples_diff_le_0": 0.0,
+      "sampling_unit": "validation row",
+      "resamples": 2000
+    },
+    {
+      "model_A": "RandomForest",
+      "model_B": "LogisticRegression",
+      "observed_diff": 0.032239844309070675,
+      "ci95_low": 0.0020871280899515485,
+      "ci95_high": 0.06017470490399341,
+      "share_resamples_diff_le_0": 0.0145,
+      "sampling_unit": "block of ~164 consecutive validation rows (time order), 50 blocks",
+      "resamples": 2000
+    }
+  ],
+  "temporal_sensitivity": {
+    "fit_rows": 24705,
+    "eval_rows": 8235,
+    "fit_positive_rate": 0.0630641570532281,
+    "eval_positive_rate": 0.261445051608986
+  },
+  "selected": "DecisionTree",
+  "dirichlet_wins": {
+    "NaiveBayes": 0.5151,
+    "DecisionTree": 0.3484,
+    "LogisticRegression": 0.0779,
+    "AdaBoost": 0.0529,
+    "RandomForest": 0.0057
+  }
+}
+
+== q5_cv_comparison
+             model  cv_macro_f1_mean  cv_macro_f1_sd  cv_macro_f1_min  cv_macro_f1_max  cv_accuracy_mean  cv_accuracy_sd
+      RandomForest            0.7117          0.0082           0.6931           0.7230            0.8733          0.0042
+      DecisionTree            0.7073          0.0161           0.6583           0.7222            0.8592          0.0128
+          AdaBoost            0.6979          0.0108           0.6764           0.7135            0.8723          0.0055
+  GradientBoosting            0.6901          0.0098           0.6683           0.7078            0.8400          0.0064
+LogisticRegression            0.6794          0.0080           0.6659           0.6968            0.8303          0.0059
+        NaiveBayes            0.6787          0.0102           0.6633           0.6938            0.8677          0.0048
+               kNN            0.6651          0.0086           0.6532           0.6805            0.8934          0.0031
+
+== q5_cost
+             model  train_s  predict_ms_per_1k  val_macro_f1
+LogisticRegression   0.1377             1.5789        0.6808
+        NaiveBayes   0.0594             2.0136        0.6846
+               kNN   0.0488            83.3364        0.6532
+      DecisionTree   0.0848             1.8237        0.7086
+      RandomForest   1.3383            11.8840        0.7130
+          AdaBoost   0.1652             1.7946        0.7112
+  GradientBoosting   2.7334             2.2392        0.6968
+
+== q5_robustness
+             model  missing_0pct  missing_10pct  missing_20pct  missing_30pct  missing_50pct  drop_at_30pct
+          AdaBoost        0.7112         0.7052         0.6957         0.6811         0.6447         0.0302
+      DecisionTree        0.7086         0.6877         0.6661         0.6489         0.6227         0.0597
+  GradientBoosting        0.6968         0.6931         0.6886         0.6677         0.6058         0.0291
+LogisticRegression        0.6808         0.6428         0.6267         0.6083         0.5953         0.0725
+        NaiveBayes        0.6846         0.6822         0.6775         0.6684         0.6466         0.0162
+      RandomForest        0.7130         0.7007         0.6883         0.6545         0.5701         0.0585
+               kNN        0.6532         0.6440         0.6331         0.6139         0.5679         0.0392
+
+== q5_paired_bootstrap
+     model_A            model_B  observed_diff  ci95_low  ci95_high  share_resamples_diff_le_0                                                     sampling_unit  resamples
+RandomForest LogisticRegression         0.0322    0.0231     0.0412                     0.0000                                                    validation row       2000
+RandomForest LogisticRegression         0.0322    0.0021     0.0602                     0.0145 block of ~164 consecutive validation rows (time order), 50 blocks       2000
+
+== q5_temporal_sensitivity
+             model  random_split_val_macro_f1  later_period_macro_f1  later_period_predicted_yes_rate
+      RandomForest                     0.7130                 0.6112                           0.1559
+               kNN                     0.6532                 0.5988                           0.1377
+    Dummy (all no)                     0.4701                 0.4248                           0.0000
+  GradientBoosting                     0.6968                 0.4100                           0.7467
+      DecisionTree                     0.7086                 0.3321                           0.8857
+        NaiveBayes                     0.6846                 0.3020                           0.9262
+LogisticRegression                     0.6808                 0.2422                           0.9705
+          AdaBoost                     0.7112                 0.2073                           1.0000
+
+== q5_multicriteria
+             model  performance_raw  robustness_raw  cost_raw_train_s  cost_raw_predict_ms_per_1k  interpretability_raw  simplicity_raw  performance_score  robustness_score  interpretability_score  cost_score  simplicity_score  weighted_total
+      DecisionTree           0.7073          0.6489            0.0848                      1.8237                     4               4             0.9062            0.5577                    0.75      0.9094            0.6667          0.7896
+          AdaBoost           0.6979          0.6811            0.1652                      1.7946                     2               3             0.7039            1.0000                    0.25      0.7365            0.3333          0.6629
+        NaiveBayes           0.6787          0.6684            0.0594                      2.0136                     4               5             0.2921            0.8261                    0.75      1.0000            1.0000          0.6446
+      RandomForest           0.7117          0.6545            1.3383                     11.8840                     2               3             1.0000            0.6347                    0.25      0.1860            0.3333          0.6257
+LogisticRegression           0.6794          0.6083            0.1377                      1.5789                     5               5             0.3060            0.0000                    1.00      0.7844            1.0000          0.4901
+  GradientBoosting           0.6901          0.6677            2.7334                      2.2392                     1               2             0.5350            0.8165                    0.00      0.0000            0.0000          0.3773
+               kNN           0.6651          0.6139            0.0488                     83.3364                     2               4             0.0000            0.0766                    0.25      0.7982            0.6667          0.2392
+
+== q5_weight_sensitivity
+  changed_weight  factor       winner    runner_up  margin
+     performance     0.5 DecisionTree   NaiveBayes  0.0278
+     performance     1.5 DecisionTree RandomForest  0.1210
+     performance     0.0   NaiveBayes DecisionTree  0.1677
+      robustness     0.5 DecisionTree     AdaBoost  0.1899
+      robustness     1.5 DecisionTree     AdaBoost  0.0750
+      robustness     0.0 DecisionTree RandomForest  0.2241
+interpretability     0.5 DecisionTree     AdaBoost  0.0964
+interpretability     1.5 DecisionTree   NaiveBayes  0.1349
+interpretability     0.0 DecisionTree     AdaBoost  0.0608
+            cost     0.5 DecisionTree RandomForest  0.1185
+            cost     1.5 DecisionTree   NaiveBayes  0.1286
+            cost     0.0 DecisionTree RandomForest  0.0652
+      simplicity     0.5 DecisionTree     AdaBoost  0.1158
+      simplicity     1.5 DecisionTree   NaiveBayes  0.1222
+      simplicity     0.0 DecisionTree     AdaBoost  0.1037
+
+== q5_dirichlet_wins
+             model  share_of_wins
+        NaiveBayes         0.5151
+      DecisionTree         0.3484
+LogisticRegression         0.0779
+          AdaBoost         0.0529
+      RandomForest         0.0057

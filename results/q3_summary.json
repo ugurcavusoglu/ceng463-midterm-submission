@@ -1,0 +1,63 @@
+{
+  "rows": 1460,
+  "numeric_features": 35,
+  "categorical_features": 44,
+  "split_sizes": {
+    "train": 876,
+    "val": 292,
+    "test": 292
+  },
+  "target_train": {
+    "mean": 180720.049086758,
+    "median": 162000.0,
+    "min": 40000.0,
+    "max": 755000.0,
+    "skew": 2.0472371084345826,
+    "skew_log1p": 0.2559166691346595
+  },
+  "grlivarea_over_4000_train": [
+    {
+      "row": 523,
+      "GrLivArea": 4676,
+      "SalePrice": 184750,
+      "SaleCondition": "Partial",
+      "OverallQual": 10
+    },
+    {
+      "row": 691,
+      "GrLivArea": 4316,
+      "SalePrice": 755000,
+      "SaleCondition": "Normal",
+      "OverallQual": 10
+    },
+    {
+      "row": 1182,
+      "GrLivArea": 4476,
+      "SalePrice": 745000,
+      "SaleCondition": "Abnorml",
+      "OverallQual": 10
+    }
+  ],
+  "grlivarea_over_4000_count": {
+    "train": 3,
+    "val": 1,
+    "test": 0
+  },
+  "lasso_nonzero_at_best_alpha": 89,
+  "n_features_after_encoding": 260,
+  "validation_rows_over_4000_sqft": 1,
+  "best_by_cv": "Lasso",
+  "best_alpha": {
+    "Ridge": 31.622776601683793,
+    "Lasso": 0.001
+  },
+  "best_dt": {
+    "max_depth": 8,
+    "min_samples_leaf": 5
+  },
+  "best_rf": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  },
+  "best_on_validation": "RandomForest"
+}

@@ -1,0 +1,26 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+row & true & p\_yes & category & age & job & contact & month & campaign & contacted\_before & poutcome & nr.employed & euribor3m \\
+\midrule
+1607 & 1 & 0.071 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 32 & unknown & telephone & may & 4 & 0 & nonexistent & 5191.000 & 4.855 \\
+17651 & 1 & 0.129 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 50 & admin. & telephone & jul & 17 & 0 & nonexistent & 5228.100 & 4.962 \\
+388 & 1 & 0.134 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 28 & unknown & telephone & may & 1 & 0 & nonexistent & 5191.000 & 4.857 \\
+5730 & 1 & 0.140 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 41 & unemployed & telephone & may & 4 & 0 & nonexistent & 5191.000 & 4.857 \\
+21389 & 1 & 0.142 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 58 & unknown & cellular & aug & 10 & 0 & nonexistent & 5228.100 & 4.963 \\
+4166 & 1 & 0.150 & FN: pdays=999 (no previous-campaign contact day) in high-employment period & 52 & services & telephone & may & 5 & 0 & nonexistent & 5191.000 & 4.858 \\
+39288 & 0 & 0.980 & FP: previous campaign succeeded, client declined & 33 & self-employed & cellular & mar & 1 & 1 & success & 5008.700 & 0.644 \\
+39289 & 0 & 0.976 & FP: previous campaign succeeded, client declined & 37 & technician & cellular & mar & 1 & 1 & success & 5008.700 & 0.644 \\
+40012 & 0 & 0.976 & FP: previous campaign succeeded, client declined & 37 & admin. & cellular & jul & 2 & 1 & success & 4991.600 & 0.790 \\
+39231 & 0 & 0.976 & FP: previous campaign succeeded, client declined & 39 & admin. & cellular & mar & 1 & 1 & success & 5008.700 & 0.650 \\
+38340 & 0 & 0.975 & FP: previous campaign succeeded, client declined & 34 & management & cellular & oct & 1 & 1 & success & 5017.500 & 0.739 \\
+37907 & 0 & 0.972 & FP: previous campaign succeeded, client declined & 25 & admin. & cellular & sep & 1 & 1 & success & 5017.500 & 0.809 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{The six most confident false negatives and the six most confident false positives of LogisticRegression on VALIDATION (ranked within each error type).}
+\label{tab:q2_error_examples}
+\end{table}

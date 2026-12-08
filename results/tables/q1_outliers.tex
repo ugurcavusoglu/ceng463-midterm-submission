@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+feature & q1 & q3 & iqr\_outliers & share \\
+\midrule
+age & 32.000 & 47.000 & 469 & 0.011 \\
+campaign & 1.000 & 3.000 & 2406 & 0.058 \\
+previous & 0.000 & 0.000 & 5625 & 0.137 \\
+duration & 102.000 & 319.000 & 2963 & 0.072 \\
+cons.conf.idx & -42.700 & -36.400 & 447 & 0.011 \\
+euribor3m & 1.344 & 4.961 & 0 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{IQR rule (1.5 x IQR) outlier counts for selected numeric features.}
+\label{tab:q1_outliers}
+\end{table}

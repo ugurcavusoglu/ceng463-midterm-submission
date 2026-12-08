@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & missing\_0pct & missing\_10pct & missing\_20pct & missing\_30pct & missing\_50pct & drop\_at\_30pct \\
+\midrule
+AdaBoost & 0.711 & 0.705 & 0.696 & 0.681 & 0.645 & 0.030 \\
+DecisionTree & 0.709 & 0.688 & 0.666 & 0.649 & 0.623 & 0.060 \\
+GradientBoosting & 0.697 & 0.693 & 0.689 & 0.668 & 0.606 & 0.029 \\
+LogisticRegression & 0.681 & 0.643 & 0.627 & 0.608 & 0.595 & 0.072 \\
+NaiveBayes & 0.685 & 0.682 & 0.677 & 0.668 & 0.647 & 0.016 \\
+RandomForest & 0.713 & 0.701 & 0.688 & 0.655 & 0.570 & 0.059 \\
+kNN & 0.653 & 0.644 & 0.633 & 0.614 & 0.568 & 0.039 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{VALIDATION Macro-F1 under MCAR missing feature cells (mean of 5 random masks per nonzero share, one clean pass at 0\%; masks identical across models).}
+\label{tab:q5_robustness}
+\end{table}

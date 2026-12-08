@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+model & train\_s & predict\_ms\_per\_1k & val\_macro\_f1 \\
+\midrule
+LogisticRegression & 0.138 & 1.579 & 0.681 \\
+NaiveBayes & 0.059 & 2.014 & 0.685 \\
+kNN & 0.049 & 83.336 & 0.653 \\
+DecisionTree & 0.085 & 1.824 & 0.709 \\
+RandomForest & 1.338 & 11.884 & 0.713 \\
+AdaBoost & 0.165 & 1.795 & 0.711 \\
+GradientBoosting & 2.733 & 2.239 & 0.697 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Single-thread cost (median of 5 runs) and VALIDATION Macro-F1 of the candidates fitted on TRAIN.}
+\label{tab:q5_cost}
+\end{table}

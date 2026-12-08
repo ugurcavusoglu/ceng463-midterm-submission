@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & MAE\_usd & RMSE\_usd & R2 & RMSE\_log & RMSE\_usd (\textless{}=4000 sq ft) & R2 (\textless{}=4000 sq ft) \\
+\midrule
+Dummy & 55,024.376 & 77,948.699 & -0.029 & 0.415 & 77,948.699 & -0.029 \\
+OLS & 16,138.640 & 28,484.409 & 0.863 & 0.140 & 28,484.409 & 0.863 \\
+Ridge & 15,830.720 & 23,755.063 & 0.904 & 0.142 & 23,755.063 & 0.904 \\
+Lasso & 15,791.944 & 23,963.239 & 0.903 & 0.142 & 23,963.239 & 0.903 \\
+DecisionTree & 25,933.545 & 35,534.898 & 0.786 & 0.208 & 35,534.898 & 0.786 \\
+RandomForest & 16,285.547 & 24,309.357 & 0.900 & 0.155 & 24,309.357 & 0.900 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Final, single TEST evaluation of the frozen Q3 models (refitted on TRAIN + VALIDATION). Last two columns: without houses above 4,000 sq ft (0 test rows).}
+\label{tab:final_test_regression}
+\end{table}

@@ -1,0 +1,13 @@
+row,true,p_yes,category,age,job,contact,month,campaign,contacted_before,poutcome,nr.employed,euribor3m
+1607,1,0.07098328769278489,FN: pdays=999 (no previous-campaign contact day) in high-employment period,32,unknown,telephone,may,4,0,nonexistent,5191.0,4.855
+17651,1,0.12863420358957636,FN: pdays=999 (no previous-campaign contact day) in high-employment period,50,admin.,telephone,jul,17,0,nonexistent,5228.1,4.962
+388,1,0.13379624726770542,FN: pdays=999 (no previous-campaign contact day) in high-employment period,28,unknown,telephone,may,1,0,nonexistent,5191.0,4.857
+5730,1,0.14034531021412908,FN: pdays=999 (no previous-campaign contact day) in high-employment period,41,unemployed,telephone,may,4,0,nonexistent,5191.0,4.857
+21389,1,0.1415327884191543,FN: pdays=999 (no previous-campaign contact day) in high-employment period,58,unknown,cellular,aug,10,0,nonexistent,5228.1,4.963
+4166,1,0.1501707667415793,FN: pdays=999 (no previous-campaign contact day) in high-employment period,52,services,telephone,may,5,0,nonexistent,5191.0,4.858
+39288,0,0.979562566961107,"FP: previous campaign succeeded, client declined",33,self-employed,cellular,mar,1,1,success,5008.7,0.644
+39289,0,0.9764467792313787,"FP: previous campaign succeeded, client declined",37,technician,cellular,mar,1,1,success,5008.7,0.644
+40012,0,0.9763263317330534,"FP: previous campaign succeeded, client declined",37,admin.,cellular,jul,2,1,success,4991.6,0.79
+39231,0,0.9756203172311007,"FP: previous campaign succeeded, client declined",39,admin.,cellular,mar,1,1,success,5008.7,0.65
+38340,0,0.9746758703604598,"FP: previous campaign succeeded, client declined",34,management,cellular,oct,1,1,success,5017.5,0.739
+37907,0,0.9715117777427912,"FP: previous campaign succeeded, client declined",25,admin.,cellular,sep,1,1,success,5017.5,0.809

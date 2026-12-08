@@ -1,0 +1,16 @@
+changed_weight,factor,winner,runner_up,margin
+performance,0.5,DecisionTree,NaiveBayes,0.027755811502057415
+performance,1.5,DecisionTree,RandomForest,0.12095538844666454
+performance,0.0,NaiveBayes,DecisionTree,0.16766878894204207
+robustness,0.5,DecisionTree,AdaBoost,0.18993191835609802
+robustness,1.5,DecisionTree,AdaBoost,0.07497759325377706
+robustness,0.0,DecisionTree,RandomForest,0.22413815913828616
+interpretability,0.5,DecisionTree,AdaBoost,0.0964400427565637
+interpretability,1.5,DecisionTree,NaiveBayes,0.13489355513350432
+interpretability,0.0,DecisionTree,AdaBoost,0.06083181123508419
+cost,0.5,DecisionTree,RandomForest,0.11854904772686425
+cost,1.5,DecisionTree,NaiveBayes,0.12857471288102884
+cost,0.0,DecisionTree,RandomForest,0.0651775737399255
+simplicity,0.5,DecisionTree,AdaBoost,0.11583197145595248
+simplicity,1.5,DecisionTree,NaiveBayes,0.12223229057319074
+simplicity,0.0,DecisionTree,AdaBoost,0.10374856246276454

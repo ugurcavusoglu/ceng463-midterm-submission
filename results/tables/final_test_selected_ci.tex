@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+model & test\_macro\_f1 & ci95\_low & ci95\_high & resamples & sampling\_unit \\
+\midrule
+DecisionTree & 0.692 & 0.678 & 0.706 & 2000 & test example (row) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Bootstrap 95\% CI of the selected model's TEST Macro-F1 (2000 row resamples).}
+\label{tab:final_test_selected_ci}
+\end{table}

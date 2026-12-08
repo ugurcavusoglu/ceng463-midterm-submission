@@ -1,0 +1,35 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+feature & type & n\_unique & NaN & unknown & sentinel\_999 & min & max & top\_level\_share \\
+\midrule
+age & numeric & 78 & 0 & 0 & 0 & 17 & 98 & 0.047 \\
+job & categorical & 12 & 0 & 330 & 0 &  &  & 0.253 \\
+marital & categorical & 4 & 0 & 80 & 0 &  &  & 0.605 \\
+education & categorical & 8 & 0 & 1731 & 0 &  &  & 0.295 \\
+default & categorical & 3 & 0 & 8597 & 0 &  &  & 0.791 \\
+housing & categorical & 3 & 0 & 990 & 0 &  &  & 0.524 \\
+loan & categorical & 3 & 0 & 990 & 0 &  &  & 0.824 \\
+contact & categorical & 2 & 0 & 0 & 0 &  &  & 0.635 \\
+month & categorical & 10 & 0 & 0 & 0 &  &  & 0.334 \\
+day\_of\_week & categorical & 5 & 0 & 0 & 0 &  &  & 0.209 \\
+duration & numeric & 1544 & 0 & 0 & 0 & 0 & 4918 & 0.004 \\
+campaign & numeric & 42 & 0 & 0 & 0 & 1 & 56 & 0.428 \\
+pdays & numeric & 27 & 0 & 0 & 39673 & 0 & 999 & 0.963 \\
+previous & numeric & 8 & 0 & 0 & 0 & 0 & 7 & 0.863 \\
+poutcome & categorical & 3 & 0 & 0 & 0 &  &  & 0.863 \\
+emp.var.rate & numeric & 10 & 0 & 0 & 0 & -3.400 & 1.400 & 0.394 \\
+cons.price.idx & numeric & 26 & 0 & 0 & 0 & 92.201 & 94.767 & 0.188 \\
+cons.conf.idx & numeric & 26 & 0 & 0 & 0 & -50.800 & -26.900 & 0.188 \\
+euribor3m & numeric & 316 & 0 & 0 & 0 & 0.634 & 5.045 & 0.070 \\
+nr.employed & numeric & 11 & 0 & 0 & 0 & 4963.600 & 5228.100 & 0.394 \\
+y & categorical & 2 & 0 & 0 & 0 &  &  & 0.887 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Dataset audit of bank-additional-full.csv (raw file).}
+\label{tab:q1_audit}
+\end{table}

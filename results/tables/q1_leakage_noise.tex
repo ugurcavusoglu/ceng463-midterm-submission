@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+procedure & validity & repeats & cv\_macro\_f1 & cv\_macro\_f1\_sd & cv\_roc\_auc & cv\_roc\_auc\_sd & cv\_pr\_auc & cv\_pr\_auc\_sd \\
+\midrule
+L3 valid: selection inside each fold (noise only) & valid & 20 & 0.491 & 0.034 & 0.503 & 0.083 & 0.192 & 0.057 \\
+L3 INVALID: selection on all 200 rows (noise only) & INVALID & 20 & 0.867 & 0.053 & 0.972 & 0.020 & 0.887 & 0.068 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\caption{Feature selection on all rows vs inside folds, with pure-noise features (no real signal exists): mean over 20 independent draws of the 5-fold CV mean; sd across the 20 draws.}
+\label{tab:q1_leakage_noise}
+\end{table}
